@@ -142,7 +142,7 @@ versionnées, et un rapport de campagne qui liste aussi ce qui n'a pas pu
 | --- | --- |
 | Plan de test | ce fichier |
 | Cas de test (12) | `docs/cas-de-test.md` |
-| Harnais automatisé | `vpnqa/`, 25 tests unitaires |
+| Harnais automatisé | `vpnqa/`, 29 tests unitaires |
 | Rapport de campagne | `docs/rapport-campagne.md` |
 | Rapports de bug | `docs/bugs/BUG-*.md` |
 | Preuves brutes | `evidence/run-<date>/` |

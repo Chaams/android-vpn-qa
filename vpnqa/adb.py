@@ -200,7 +200,7 @@ class Adb:
     def ui_dump(self, local_path: str | Path) -> str:
         """Dump the current window hierarchy and return the XML text."""
 
-        self.shell("uiautomator dump /sdcard/window.xml").ok or None
+        self.shell("uiautomator dump /sdcard/window.xml")
         target = Path(local_path)
         target.parent.mkdir(parents=True, exist_ok=True)
         self.run("pull", "/sdcard/window.xml", str(target), check=True)

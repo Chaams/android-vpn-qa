@@ -36,7 +36,7 @@ from .checks import (
 )
 from .report import to_junit, to_markdown
 
-CONNECT_LABELS = ("start", "connect", "connecter", "demarrer", "se connecter", "turn on", "on")
+CONNECT_LABELS = ("start", "connect", "connecter", "demarrer", "turn on")
 CONSENT_LABELS = ("ok", "allow", "autoriser", "accepter", "continue", "je comprends")
 
 

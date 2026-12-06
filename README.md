@@ -48,7 +48,7 @@ python -m vpnqa run --package com.psiphon3 \
 | `LIF-01` | survit 20 s en arrière-plan, tunnel intact |
 | `LIF-02` | rotation d'écran sans crash |
 
-Les tests unitaires (25) tournent sans appareil : `python -m pytest`.
+Les tests unitaires (29) tournent sans appareil : `python -m pytest`.
 
 ## Résultats
 
