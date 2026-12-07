@@ -3,11 +3,11 @@ from __future__ import annotations
 from vpnqa.checks import (
     crash_lines,
     dns_servers,
-    find_text_bounds,
     has_vpn_transport,
     parse_tunnels,
     route_device,
     service_components,
+    vpn_dns_servers,
 )
 
 IP_LINK = """\
@@ -33,8 +33,30 @@ def test_route_device_reads_the_dev_field():
 
 
 def test_has_vpn_transport():
+    assert has_vpn_transport("NetworkAgentInfo{network{102}  ni{VPN CONNECTED extra: }")
+    assert has_vpn_transport("nc{[ Transports: VPN Capabilities: INTERNET&NOT_VPN ]}")
     assert has_vpn_transport("NetworkAgentInfo{...} transports: TRANSPORT_VPN}")
     assert not has_vpn_transport("transports: TRANSPORT_WIFI}")
+
+
+def test_has_vpn_transport_ignores_capability_negations():
+    dump = (
+        "NetworkAgentInfo{network{100}  ni{WIFI CONNECTED} "
+        "nc{[ Transports: WIFI Capabilities: NOT_VPN&VALIDATED ]} "
+        "Score(Policies : IS_VPN&EVER_VALIDATED) }"
+    )
+    assert not has_vpn_transport(dump)
+
+
+def test_vpn_dns_servers_only_returns_the_vpn_agent_servers():
+    dump = (
+        "  NetworkAgentInfo{network{100}  ni{WIFI CONNECTED} "
+        "lp{{InterfaceName: wlan0 DnsAddresses: [ /10.0.2.3 ] }} }\n"
+        "  NetworkAgentInfo{network{102}  ni{VPN CONNECTED} "
+        "lp{{InterfaceName: tun0 DnsAddresses: [ /10.42.0.1, /1.1.1.1 ] }} }\n"
+    )
+    assert vpn_dns_servers(dump) == ["10.42.0.1", "1.1.1.1"]
+    assert vpn_dns_servers("NetworkAgentInfo{network{100}  ni{WIFI CONNECTED}}") == []
 
 
 def test_dns_servers_are_deduplicated_and_stripped():
@@ -68,23 +90,3 @@ def test_service_components():
     assert service_components(dump) == ["com.example.vpn/.VpnService", "com.example.vpn/.KeepAlive"]
 
 
-UI_XML = """<?xml version="1.0" encoding="UTF-8"?>
-<hierarchy rotation="0">
-  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" bounds="[0,0][1080,2400]">
-    <node index="1" text="Start" resource-id="com.example.vpn:id/connect" class="android.widget.Button" bounds="[240,1800][840,2000]" />
-    <node index="2" text="" content-desc="Settings" class="android.widget.ImageButton" bounds="[960,80][1060,180]" />
-  </node>
-</hierarchy>
-"""
-
-
-def test_find_text_bounds_returns_label_and_bounds():
-    assert find_text_bounds(UI_XML, ["start"]) == ("Start", "[240,1800][840,2000]")
-
-
-def test_find_text_bounds_is_case_insensitive_on_content_desc():
-    assert find_text_bounds(UI_XML, ["SETTINGS"]) == ("Settings", "[960,80][1060,180]")
-
-
-def test_find_text_bounds_returns_none_when_label_is_absent():
-    assert find_text_bounds(UI_XML, ["stop", "deconnecter"]) is None

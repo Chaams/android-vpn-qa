@@ -178,8 +178,10 @@ class Adb:
     def logcat_clear(self) -> Result:
         return self.run("logcat", "-c")
 
-    def logcat_dump(self, filters: str | None = None) -> str:
+    def logcat_dump(self, filters: str | None = None, lines: int | None = None) -> str:
         args = ["logcat", "-d", "-v", "threadtime"]
+        if lines:
+            args += ["-t", str(lines)]
         if filters:
             args += filters.split()
         return self.run(*args, timeout=120).stdout

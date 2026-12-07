@@ -31,6 +31,7 @@ from .checks import (
     check_survives_background,
     check_tunnel,
     crash_lines,
+    extract_ip,
     find_text_bounds,
     parse_tunnels,
 )
@@ -92,7 +93,7 @@ def cmd_doctor(args) -> int:
 
 RECORD_COMMANDS = {
     "props.txt": ["shell", "getprop"],
-    "ip-link.txt": ["shell", "ip -o link show"],
+    "ip-addr.txt": ["shell", "ip addr"],
     "ip-route.txt": ["shell", "ip route get 8.8.8.8"],
     "ip-rule.txt": ["shell", "ip rule show"],
     "connectivity.txt": ["shell", "dumpsys connectivity"],
@@ -109,7 +110,7 @@ def cmd_record(args) -> int:
     for name, command in RECORD_COMMANDS.items():
         (out / name).write_text(adb.run(*command, timeout=120).stdout, encoding="utf-8")
 
-    logcat = adb.logcat_dump()
+    logcat = adb.logcat_dump(lines=3000)
     (out / "logcat.txt").write_text(logcat, encoding="utf-8")
     (out / "logcat-crashes.txt").write_text("\n".join(crash_lines(logcat)), encoding="utf-8")
 
@@ -124,7 +125,7 @@ def cmd_record(args) -> int:
     except AdbError as exc:
         _say(f"capture indisponible: {exc}")
 
-    tunnels = parse_tunnels((out / "ip-link.txt").read_text(encoding="utf-8"))
+    tunnels = parse_tunnels((out / "ip-addr.txt").read_text(encoding="utf-8"))
     meta = {
         "label": args.label,
         "captured_at": _stamp(),
@@ -174,7 +175,7 @@ def _connect(adb: Adb, workdir: Path, wait: int) -> bool:
 
     deadline = time.time() + wait
     while time.time() < deadline:
-        tunnels = parse_tunnels(adb.shell("ip -o link show").stdout)
+        tunnels = parse_tunnels(adb.shell("ip addr").stdout)
         if tunnels:
             _say(f"tunnel actif: {', '.join(tunnels)}")
             return True
@@ -265,6 +266,80 @@ def _finish(results: list[CheckResult], out: Path, args) -> None:
 
 
 # --------------------------------------------------------------------------
+# egress (public IP leak check)
+# --------------------------------------------------------------------------
+
+
+EGRESS_HOST = "ifconfig.me"
+EGRESS_FALLBACKS = ("checkip.amazonaws.com", "api.ipify.org")
+EGRESS_REMOTE = "/data/local/tmp/vpnqa-requete.txt"
+
+
+def read_egress(adb: Adb, workdir: Path, hosts: tuple[str, ...] | None = None, timeout: int = 10,
+                attempts: int = 3) -> dict:
+    """Ask a plain-HTTP service which IP the device appears from.
+
+    ``curl`` is not installed on the emulator images, but ``toybox nc`` is.
+    The request is pushed as a file so no shell quoting can corrupt the CRLF.
+    Public echo services answer with an empty body from time to time, so the
+    call is retried on a fallback host before giving up.
+    """
+
+    hosts = hosts or (EGRESS_HOST, *EGRESS_FALLBACKS)
+    request = workdir / "requete-http.txt"
+    request.parent.mkdir(parents=True, exist_ok=True)
+
+    data: dict = {"timestamp": _stamp(), "attempts": 0, "host": "", "ip": None, "raw": ""}
+    for attempt in range(attempts):
+        host = hosts[attempt % len(hosts)]
+        data["host"] = host
+        data["attempts"] = attempt + 1
+        request.write_text(
+            f"GET / HTTP/1.0\r\nHost: {host}\r\nUser-Agent: vpnqa\r\n\r\n",
+            encoding="utf-8",
+            newline="",
+        )
+        adb.run("push", str(request), EGRESS_REMOTE, check=True)
+        raw = adb.shell(f"toybox nc -w {timeout} {host} 80 < {EGRESS_REMOTE}", timeout=timeout + 20).stdout
+        data["raw"] = raw.replace("\r\n", "\n").strip()
+        data["ip"] = extract_ip(raw)
+        if data["ip"]:
+            break
+        time.sleep(2)
+
+    data["route"] = adb.shell("ip route get 1.1.1.1").text
+    data["tunnels"] = parse_tunnels(adb.shell("ip addr").stdout)
+    return data
+
+
+def format_egress(data: dict) -> str:
+    lines = [
+        f"timestamp: {data['timestamp']}",
+        f"host: {data['host']} (tentative {data.get('attempts', 1)})",
+        f"route: {data['route']}",
+        f"tunnels: {', '.join(data['tunnels']) or 'aucun'}",
+        f"ip: {data['ip'] or 'inconnue'}",
+    ]
+    if data.get("raw"):
+        lines += ["", "reponse brute:", data["raw"]]
+    return "\n".join(lines) + "\n"
+
+
+def cmd_egress(args) -> int:
+    adb = _build_adb(args)
+    workdir = Path(args.out).parent if args.out else Path("evidence")
+    data = read_egress(adb, workdir, timeout=args.timeout)
+    text = format_egress(data)
+
+    if args.out:
+        target = Path(args.out)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding="utf-8")
+    print(text)
+    return 0 if data["ip"] else 1
+
+
+# --------------------------------------------------------------------------
 # argparse
 # --------------------------------------------------------------------------
 
@@ -295,6 +370,11 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--lifecycle", action="store_true", help="checks arriere-plan, rotation, arret force")
     run.add_argument("--background-seconds", type=int, default=20)
     run.set_defaults(func=cmd_run)
+
+    egress = sub.add_parser("egress", help="verifie l'IP publique de sortie (fuite)")
+    egress.add_argument("--out", help="fichier de preuve a ecrire")
+    egress.add_argument("--timeout", type=int, default=10)
+    egress.set_defaults(func=cmd_egress)
 
     return parser
 

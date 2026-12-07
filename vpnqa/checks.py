@@ -28,6 +28,8 @@ _CRASH_MARKERS = (
 
 _VPN_SERVICE_RE = re.compile(r"ServiceRecord\{[^{}]*?\b([a-z][\w]*(?:\.[a-z][\w]*)+)/([\w.$]+)\}", re.S)
 
+_IPV4_RE = re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b")
+
 
 @dataclass
 class CheckResult:
@@ -66,7 +68,37 @@ def route_device(ip_route_output: str) -> str | None:
 
 
 def has_vpn_transport(dumpsys_connectivity: str) -> bool:
-    return "TRANSPORT_VPN" in dumpsys_connectivity
+    """True when the dump contains a VPN network agent.
+
+    The wording differs between Android releases: ``ni{VPN CONNECTED`` on
+    API 30+, ``Transports: VPN`` in capability descriptors, and the older
+    ``TRANSPORT_VPN`` constant.  ``NOT_VPN`` and ``IS_VPN`` in the score
+    must not match, hence the word boundaries.
+    """
+
+    return bool(re.search(r"ni\{VPN\b|\bTRANSPORT_VPN\b|Transports:[^\]]*\bVPN\b", dumpsys_connectivity))
+
+
+def _network_agents(dumpsys_connectivity: str) -> list[str]:
+    """Split the dump into one chunk per ``NetworkAgentInfo``."""
+
+    chunks = re.split(r"(?=NetworkAgentInfo\{network\{)", dumpsys_connectivity)
+    return [chunk for chunk in chunks if chunk.startswith("NetworkAgentInfo{network{")]
+
+
+def vpn_dns_servers(dumpsys_connectivity: str) -> list[str]:
+    """DNS servers announced by the VPN network only."""
+
+    for agent in _network_agents(dumpsys_connectivity):
+        if re.search(r"ni\{VPN\b", agent) or re.search(r"Transports:[^\]]*\bVPN\b", agent):
+            servers: list[str] = []
+            for match in re.finditer(r"DnsAddresses:\s*\[([^\]]*)\]", agent):
+                for raw in match.group(1).split(","):
+                    addr = raw.strip().lstrip("/").strip()
+                    if addr and addr not in servers:
+                        servers.append(addr)
+            return servers
+    return []
 
 
 def dns_servers(dumpsys_connectivity: str) -> list[str]:
@@ -87,6 +119,32 @@ def crash_lines(logcat: str) -> list[str]:
     return [line for line in logcat.splitlines() if any(m in line for m in _CRASH_MARKERS)]
 
 
+def extract_ip(http_response: str) -> str | None:
+    """Return the public IP found in a plain-HTTP response body.
+
+    ``checkip.amazonaws.com`` answers with the bare address, while
+    ``ifconfig.me`` returns an HTML table containing
+    ``"forwarded":"51.159.197.229,...``.  Both shapes are handled, and the
+    fallback scans the last non-empty line.
+    """
+
+    forwarded = re.search(
+        r'forwarded(?:&quot;|")?\s*:\s*(?:&quot;|")?((?:\d{1,3}\.){3}\d{1,3})',
+        http_response,
+    )
+    if forwarded:
+        return forwarded.group(1)
+
+    for line in reversed(http_response.splitlines()):
+        line = line.strip()
+        if not line:
+            continue
+        match = _IPV4_RE.search(line)
+        if match:
+            return match.group(0)
+    return None
+
+
 def service_components(dumpsys_activity_services: str) -> list[str]:
     """List the ``package/Service`` pairs declared in ``dumpsys activity services``."""
 
@@ -99,14 +157,19 @@ def service_components(dumpsys_activity_services: str) -> list[str]:
 
 
 def find_text_bounds(xml: str, candidates: Iterable[str]) -> tuple[str, str] | None:
-    """Find the first node whose text/content-desc matches a candidate label.
+    """Find the best node among those whose text/content-desc matches a label.
 
     Returns ``(label, bounds)`` where ``bounds`` is ``"[x1,y1][x2,y2]"``.
     Matching is case-insensitive and accepts a substring, because VPN apps
-    rename their main button between releases and locales.
+    rename their main button between releases and locales.  An exact match
+    always wins over a substring, and the shortest substring wins over a
+    longer one: tapping "Allow" must not hit the title "Allow Psiphon to
+    send you notifications?".
     """
 
-    wanted = [c.lower() for c in candidates if c]
+    wanted = [c.strip().lower() for c in candidates if c and c.strip()]
+    best: tuple[int, int, str, str] | None = None
+
     for node in re.finditer(r"<node\b[^>]*>", xml):
         tag = node.group(0)
         for attribute in ('text="', 'content-desc="'):
@@ -115,11 +178,22 @@ def find_text_bounds(xml: str, candidates: Iterable[str]) -> tuple[str, str] | N
                 continue
             value_start = start + len(attribute)
             value_end = tag.find('"', value_start)
-            value = tag[value_start:value_end].strip().lower()
+            raw = tag[value_start:value_end].strip()
+            value = raw.lower()
             bounds = re.search(r'bounds="(\[[^"]+\])"', tag)
-            if value and bounds and any(w in value for w in wanted):
-                return tag[value_start:value_end].strip(), bounds.group(1)
-    return None
+            if not raw or not bounds:
+                continue
+
+            for needle in wanted:
+                if needle not in value:
+                    continue
+                exact = 0 if value == needle else 1
+                score = (exact, len(value))
+                if best is None or score < best[:2]:
+                    best = (exact, len(value), raw, bounds.group(1))
+                break
+
+    return (best[2], best[3]) if best else None
 
 
 # --------------------------------------------------------------------------
@@ -188,7 +262,7 @@ def check_launch(adb: Adb, package: str) -> CheckResult:
 
 
 def check_tunnel(adb: Adb) -> CheckResult:
-    links = adb.shell("ip -o link show").stdout
+    links = adb.shell("ip addr").stdout
     tunnels = parse_tunnels(links)
     if tunnels:
         return CheckResult(
@@ -196,7 +270,7 @@ def check_tunnel(adb: Adb) -> CheckResult:
             "Tunnel interface exists",
             PASS,
             f"interfaces: {', '.join(tunnels)}",
-            [f"ip -o link show -> {', '.join(tunnels)}"],
+            [f"ip addr -> {', '.join(tunnels)}"],
         )
     return CheckResult("VPN-01", "Tunnel interface exists", FAIL, "aucune interface tun/ppp")
 
@@ -207,7 +281,7 @@ def check_routing(adb: Adb) -> CheckResult:
     if not iface:
         return CheckResult("VPN-02", "Default route uses the tunnel", FAIL, "route illisible", [route])
 
-    tunnels = parse_tunnels(adb.shell("ip -o link show").stdout)
+    tunnels = parse_tunnels(adb.shell("ip addr").stdout)
     if iface in tunnels:
         return CheckResult("VPN-02", "Default route uses the tunnel", PASS, f"8.8.8.8 via {iface}", [route])
     return CheckResult(
@@ -221,17 +295,17 @@ def check_routing(adb: Adb) -> CheckResult:
 
 def check_dns(adb: Adb) -> CheckResult:
     dump = adb.dumpsys("connectivity")
-    servers = dns_servers(dump)
+    servers = vpn_dns_servers(dump)
     if not has_vpn_transport(dump):
-        return CheckResult("VPN-03", "DNS handled by the VPN", FAIL, "aucun reseau TRANSPORT_VPN")
+        return CheckResult("VPN-03", "DNS handled by the VPN", FAIL, "aucun agent reseau VPN dans dumpsys connectivity")
     if not servers:
-        return CheckResult("VPN-03", "DNS handled by the VPN", WARN, "reseau VPN present, DNS non annonce")
+        return CheckResult("VPN-03", "DNS handled by the VPN", WARN, "agent VPN present, aucun DNS annonce")
     return CheckResult(
         "VPN-03",
         "DNS handled by the VPN",
         PASS,
-        f"DNS annonces: {', '.join(servers)}",
-        [f"DnsAddresses: {', '.join(servers)}"],
+        f"DNS du reseau VPN: {', '.join(servers)}",
+        [f"DnsAddresses (agent VPN): {', '.join(servers)}"],
     )
 
 
@@ -245,7 +319,7 @@ def check_survives_background(adb: Adb, package: str, seconds: int = 20) -> Chec
     adb.shell("input keyevent KEYCODE_HOME")
     adb.shell(f"sleep {seconds}")
     pid_after = adb.shell(f"pidof {package}").text
-    tunnels = parse_tunnels(adb.shell("ip -o link show").stdout)
+    tunnels = parse_tunnels(adb.shell("ip addr").stdout)
 
     if not pid_after:
         return CheckResult(
@@ -255,6 +329,11 @@ def check_survives_background(adb: Adb, package: str, seconds: int = 20) -> Chec
             "le processus a ete tue pendant l'arriere-plan",
             [f"pid avant={pid_before or 'n/a'}", "pid apres=vide"],
         )
+
+    adb.launch(package)
+    adb.shell("sleep 2")
+    focus = adb.focused_component()
+
     detail = f"pid {pid_before or '?'} -> {pid_after}"
     if not tunnels:
         return CheckResult(
@@ -263,10 +342,25 @@ def check_survives_background(adb: Adb, package: str, seconds: int = 20) -> Chec
             FAIL,
             f"{detail}, mais le tunnel est tombe",
         )
-    return CheckResult("LIF-01", f"Survives {seconds}s in background", PASS, f"{detail}, tunnel intact")
+    if package not in focus:
+        return CheckResult(
+            "LIF-01",
+            f"Survives {seconds}s in background",
+            FAIL,
+            f"{detail}, tunnel intact, mais retour au premier plan rate ({focus or 'inconnu'})",
+        )
+    return CheckResult(
+        "LIF-01",
+        f"Survives {seconds}s in background",
+        PASS,
+        f"{detail}, tunnel intact, app revenue au premier plan",
+    )
 
 
 def check_rotation(adb: Adb, package: str) -> CheckResult:
+    if package not in adb.focused_component():
+        adb.launch(package)
+        adb.shell("sleep 2")
     adb.shell("settings put system accelerometer_rotation 0")
     adb.logcat_clear()
     adb.shell("settings put system user_rotation 1")  # 1 = 90 deg
@@ -294,7 +388,7 @@ def check_force_stop_teardown(adb: Adb, package: str) -> CheckResult:
 
     adb.shell(f"am force-stop {package}")
     adb.shell("sleep 3")
-    tunnels = parse_tunnels(adb.shell("ip -o link show").stdout)
+    tunnels = parse_tunnels(adb.shell("ip addr").stdout)
     route = adb.shell("ip route get 8.8.8.8").stdout.strip()
     iface = route_device(route)
 
