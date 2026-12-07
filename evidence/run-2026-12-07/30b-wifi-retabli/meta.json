@@ -1,0 +1,11 @@
+{
+  "label": "30b-wifi-retabli",
+  "captured_at": "2026-12-07T00:21:22Z",
+  "package": "se.leap.riseupvpn",
+  "focus": "mCurrentFocus=Window{60cf7d3 u0 se.leap.riseupvpn/se.leap.bitmaskclient.base.MainActivity}",
+  "tunnels": [
+    "tun0"
+  ],
+  "route": "8.8.8.8 dev tun0 table tun0 src 10.42.0.19 uid 0 \n    cache",
+  "crashes": 0
+}

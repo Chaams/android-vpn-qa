@@ -1,0 +1,76 @@
+[
+  {
+    "id": "DEV-01",
+    "title": "Device reachable",
+    "status": "PASS",
+    "detail": "sdk_gphone64_x86_64 / API 34 / x86_64 (emulateur)",
+    "evidence": [
+      "ro.product.model=sdk_gphone64_x86_64",
+      "ro.build.version.sdk=34"
+    ]
+  },
+  {
+    "id": "APP-01",
+    "title": "Application installed",
+    "status": "PASS",
+    "detail": "se.leap.riseupvpn present",
+    "evidence": [
+      "versionName=1.7.1"
+    ]
+  },
+  {
+    "id": "APP-02",
+    "title": "Cold start shows the app",
+    "status": "PASS",
+    "detail": "focus: mCurrentFocus=Window{74bc09 u0 se.leap.riseupvpn/se.leap.bitmaskclient.base.MainActivity}",
+    "evidence": []
+  },
+  {
+    "id": "VPN-01",
+    "title": "Tunnel interface exists",
+    "status": "PASS",
+    "detail": "interfaces: tun0",
+    "evidence": [
+      "ip addr -> tun0"
+    ]
+  },
+  {
+    "id": "VPN-02",
+    "title": "Default route uses the tunnel",
+    "status": "PASS",
+    "detail": "8.8.8.8 via tun0",
+    "evidence": [
+      "8.8.8.8 dev tun0 table tun0 src 10.42.0.6 uid 0 \n    cache"
+    ]
+  },
+  {
+    "id": "VPN-03",
+    "title": "DNS handled by the VPN",
+    "status": "PASS",
+    "detail": "DNS du reseau VPN: 10.42.0.1",
+    "evidence": [
+      "DnsAddresses (agent VPN): 10.42.0.1"
+    ]
+  },
+  {
+    "id": "LIF-01",
+    "title": "Survives 20s in background",
+    "status": "PASS",
+    "detail": "pid 8209 -> 8209, tunnel intact, app revenue au premier plan",
+    "evidence": []
+  },
+  {
+    "id": "LIF-02",
+    "title": "Rotation does not kill the app",
+    "status": "PASS",
+    "detail": "activite conservee en paysage",
+    "evidence": []
+  },
+  {
+    "id": "VPN-04",
+    "title": "Force-stop tears the tunnel down",
+    "status": "PASS",
+    "detail": "plus de tunnel, sortie par wlan0",
+    "evidence": []
+  }
+]

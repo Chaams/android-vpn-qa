@@ -1,0 +1,11 @@
+{
+  "label": "15-tunnel-etabli",
+  "captured_at": "2026-12-07T00:06:54Z",
+  "package": "se.leap.riseupvpn",
+  "focus": "mCurrentFocus=Window{8eb8491 u0 se.leap.riseupvpn/se.leap.bitmaskclient.base.MainActivity}",
+  "tunnels": [
+    "tun0"
+  ],
+  "route": "8.8.8.8 dev tun0 table 1018 src 10.42.0.30 uid 2000 \n    cache",
+  "crashes": 0
+}

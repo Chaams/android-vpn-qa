@@ -1,0 +1,9 @@
+{
+  "label": "01-avant-connexion",
+  "captured_at": "2026-12-06T23:58:39Z",
+  "package": "com.psiphon3",
+  "focus": "mCurrentFocus=Window{a6a777b u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}",
+  "tunnels": [],
+  "route": "8.8.8.8 via 10.0.2.2 dev wlan0 table 1016 src 10.0.2.16 uid 2000 \n    cache",
+  "crashes": 0
+}

@@ -1,0 +1,87 @@
+--------- beginning of main
+12-07 01:16:03.255  1177  1177 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1868.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1142254, downTime=1142254, deviceId=-1, source=0x1002, displayId=0, eventId=-1042521611 }
+12-07 01:16:03.255  1177  1177 D TaplEvents: TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=540.0, y[0]=1868.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1142254, downTime=1142254, deviceId=-1, source=0x1002, displayId=0, eventId=-1026807586 }
+12-07 01:16:03.271   417  6252 D audioserver: FGS Logger Transaction failed
+12-07 01:16:03.271   417  6252 D audioserver: -129
+12-07 01:16:03.272  8538  8574 D EGL_emulation: app_time_stats: avg=8608.77ms min=3.16ms max=275075.00ms count=32
+--------- beginning of system
+12-07 01:16:03.287   541  3313 D CoreBackPreview: Window{d5df7bd u0 se.leap.riseupvpn/se.leap.bitmaskclient.base.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6086503, mPriority=0, mIsAnimationCallback=false}
+12-07 01:16:03.323  8538  8574 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-07 01:16:03.349  8538  8563 E GoLog   : s_glBindAttribLocation: bind attrib 0 name inPosition
+12-07 01:16:03.349  8538  8563 E GoLog   : s_glBindAttribLocation: bind attrib 1 name inColor
+12-07 01:16:03.349  8538  8563 E GoLog   : s_glBindAttribLocation: bind attrib 2 name inShadowParams
+12-07 01:16:03.535   417   511 D audioserver: FGS Logger Transaction failed
+12-07 01:16:03.535   417   511 D audioserver: -129
+12-07 01:16:03.591  8538  8611 I openvpn : Line from managment >BYTECOUNT:377991,165491
+12-07 01:16:03.591  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 377991,165491
+12-07 01:16:03.796  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:03.796  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:03.807   899   991 D EGL_emulation: app_time_stats: avg=1125.11ms min=67.57ms max=2182.64ms count=2
+12-07 01:16:04.904  8538  8574 D EGL_emulation: app_time_stats: avg=110.13ms min=0.84ms max=1349.22ms count=13
+12-07 01:16:05.846  8538  8611 I openvpn : Line from managment >BYTECOUNT:377991,165491
+12-07 01:16:05.847  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 377991,165491
+12-07 01:16:06.051  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:06.051  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:06.056   899   991 D EGL_emulation: app_time_stats: avg=1124.41ms min=67.29ms max=2181.54ms count=2
+12-07 01:16:06.371   360  6452 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 1987776
+12-07 01:16:06.386   899   899 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-07 01:16:07.925  8538  8611 I openvpn : Line from managment >BYTECOUNT:378031,165491
+12-07 01:16:07.925  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378031,165491
+12-07 01:16:08.133  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:08.133  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:08.141   899   991 D EGL_emulation: app_time_stats: avg=1042.90ms min=67.69ms max=2018.11ms count=2
+12-07 01:16:08.959   899   899 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-07 01:16:09.182  8538  8611 I openvpn : Line from managment >BYTECOUNT:378071,165531
+12-07 01:16:09.182  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378071,165531
+12-07 01:16:09.388  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:09.389  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:09.407   899   991 D EGL_emulation: app_time_stats: avg=632.88ms min=69.81ms max=1195.94ms count=2
+12-07 01:16:11.439  8538  8611 I openvpn : Line from managment >BYTECOUNT:378071,165531
+12-07 01:16:11.439  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378071,165531
+12-07 01:16:11.645  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:11.645  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:11.657   899   991 D EGL_emulation: app_time_stats: avg=1124.98ms min=67.04ms max=2182.92ms count=2
+12-07 01:16:11.963   899   899 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-07 01:16:13.557  8538  8611 I openvpn : Line from managment >BYTECOUNT:378071,165531
+12-07 01:16:13.557  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378071,165531
+12-07 01:16:13.764  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:13.764  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:13.779   899   991 D EGL_emulation: app_time_stats: avg=1060.89ms min=66.88ms max=2054.89ms count=2
+12-07 01:16:15.678  8538  8611 I openvpn : Line from managment >BYTECOUNT:378071,165531
+12-07 01:16:15.678  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378071,165531
+12-07 01:16:15.882  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:15.882  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:15.889   899   991 D EGL_emulation: app_time_stats: avg=1054.53ms min=63.10ms max=2045.96ms count=2
+12-07 01:16:16.387   899   899 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-07 01:16:17.774   541   555 W ProcessStats: Tracking association SourceState{4257d5f com.google.android.gms.persistent/10130 BFgs #12504} whose proc state 4 is better than process ProcessState{d7fb636 com.google.android.gms/10130 pkg=com.google.android.gms} proc state 14 (21 skipped)
+12-07 01:16:17.797  8538  8611 I openvpn : Line from managment >BYTECOUNT:378071,165531
+12-07 01:16:17.797  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378071,165531
+12-07 01:16:17.817  1840  2225 I WorkerManager: dispose()
+12-07 01:16:17.817  1840  2225 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-07 01:16:17.971   899   899 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-07 01:16:18.005  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:18.005  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:18.023   899   991 D EGL_emulation: app_time_stats: avg=1066.82ms min=84.99ms max=2048.66ms count=2
+12-07 01:16:19.953  8538  8611 I openvpn : Line from managment >BYTECOUNT:378111,165571
+12-07 01:16:19.953  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378111,165571
+12-07 01:16:20.160  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:20.161  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:20.175   899   991 D EGL_emulation: app_time_stats: avg=1075.91ms min=67.71ms max=2084.11ms count=2
+12-07 01:16:20.976   899   899 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-07 01:16:22.073  8538  8611 I openvpn : Line from managment >BYTECOUNT:378111,165571
+12-07 01:16:22.073  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378111,165571
+12-07 01:16:22.279  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:22.279  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:22.291   899   991 D EGL_emulation: app_time_stats: avg=1058.30ms min=66.90ms max=2049.70ms count=2
+12-07 01:16:23.182   541   628 W CpuMonitorService: Current CPU frequency (2312190) is greater than maximum CPU frequency (2) for policy ID (1). Skipping CPU frequency policy
+12-07 01:16:24.275  8538  8611 I openvpn : Line from managment >BYTECOUNT:378111,165571
+12-07 01:16:24.275  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378111,165571
+12-07 01:16:24.480  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:24.480  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:24.491   899   991 D EGL_emulation: app_time_stats: avg=1099.74ms min=82.73ms max=2116.75ms count=2
+12-07 01:16:26.386   899   899 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-07 01:16:26.477  8538  8611 I openvpn : Line from managment >BYTECOUNT:378111,165571
+12-07 01:16:26.477  8538  8611 D >>>>    : CMD: BYTECOUNTargument: 378111,165571
+12-07 01:16:26.682  1648  2149 W AiAiEcho: LyftNotificationParser Ridesharing ETA not enabled
+12-07 01:16:26.682  1648  2149 W AiAiEcho: SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+12-07 01:16:26.691   899   991 D EGL_emulation: app_time_stats: avg=1099.96ms min=82.80ms max=2117.12ms count=2

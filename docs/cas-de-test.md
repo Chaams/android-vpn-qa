@@ -1,12 +1,23 @@
-# Cas de test — Psiphon Android
+# Cas de test — VPN gratuit Android (Psiphon, puis Riseup VPN)
 
 12 cas couvrant le cycle de vie du tunnel et la robustesse côté appareil.
 Les résultats de la campagne sont dans
 [`rapport-campagne.md`](rapport-campagne.md), les preuves brutes dans
 [`../evidence/`](../evidence/).
 
+> **Note d'exécution.** Ces cas ont été écrits pour Psiphon 2.5.13. Sur
+> l'émulateur `x86_64`, Psiphon crashe dès la première connexion
+> ([BUG-01](bugs/BUG-01-psiphon-sigill-emulateur-x86_64.md)) : les cas TC-03
+> à TC-12 ont été exécutés sur Riseup VPN 1.7.1. Les étapes nominales sont
+> identiques (un bouton de connexion, un état affiché, un tunnel `tun*`) ;
+> seuls les libellés d'interface diffèrent.
+
 Conventions : **PA** = précondition, **ET** = étapes, **RA** = résultat
 attendu, **Auto** = check automatisé correspondant (`python -m vpnqa run`).
+
+Sur l'image système utilisée, `ip -o link show` et `ip link` renvoient
+`request send failed: Permission denied` ; les relevés se font avec
+`ip addr`.
 
 ---
 
@@ -104,7 +115,7 @@ physique, aucun `FATAL EXCEPTION`, l'UI revient à l'état déconnecté.
 **ET**
 1. `adb shell pidof <package>` (PID initial).
 2. `adb shell input keyevent KEYCODE_HOME`.
-3. Attendre 20 s, relever le PID et `ip -o link show`.
+3. Attendre 20 s, relever le PID et `ip addr`.
 
 **RA** : le processus survit (ou redémarre proprement) et le tunnel reste
 établi ; le retour au premier plan retrouve l'état connecté.
@@ -162,7 +173,7 @@ action explicite.
 **PA** : tunnel établi sur Wi-Fi.
 **ET**
 1. `adb shell svc wifi disable` (coupe l'interface Wi-Fi).
-2. Attendre 15 s, relever l'état UI, `ip -o link show`, logcat.
+2. Attendre 15 s, relever l'état UI, `ip addr`, logcat.
 3. `adb shell svc wifi enable`.
 
 **RA** : la connexion survit ou se rétablit automatiquement ; si elle tombe,
@@ -177,7 +188,7 @@ l'UI le dit clairement et le tunnel ne reste pas affiché comme actif.
 **PA** : suite à TC-10 ou TC-11, réseau revenu.
 **ET**
 1. Attendre 30 s sans interaction.
-2. Vérifier `ip -o link show` et l'état UI.
+2. Vérifier `ip addr` et l'état UI.
 3. Si aucune reconnexion, appuyer sur le bouton de connexion et relever le
    temps de rétablissement.
 

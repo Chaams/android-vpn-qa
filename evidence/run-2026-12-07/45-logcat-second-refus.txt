@@ -1,0 +1,60 @@
+12-07 01:25:08.631 12315 12315 V GraphicsEnvironment: ANGLE GameManagerService for com.psiphon3: false
+12-07 01:25:08.631 12315 12315 V GraphicsEnvironment: com.psiphon3 is not listed in per-application setting
+12-07 01:25:08.737   416   416 I WVCdm-DrmFactory: [app][com.psiphon3] calling virtual ::ndk::ScopedAStatus wvdrm::hardware::drm::widevine::WVDrmFactory::createDrmPlugin(const Uuid &, const string &, std::shared_ptr< ::aidl::android::hardware::drm::IDrmPlugin> *)
+12-07 01:25:08.754 12315 12363 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 12363 (DefaultDispatch), pid 12315 (om.psiphon3:vpn)
+12-07 01:25:08.764 12322 12322 F DEBUG   : Cmdline: com.psiphon3
+12-07 01:25:08.764 12322 12322 F DEBUG   : pid: 11587, tid: 12317, name: DefaultDispatch  >>> com.psiphon3 <<<
+12-07 01:25:08.764 12322 12322 F DEBUG   : signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-07 01:25:08.792   541 12373 W ActivityTaskManager:   Force finishing activity com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity
+12-07 01:25:08.798 12315 12315 W DefaultDispatch: type=1400 audit(0.0:312): avc:  denied  { getattr } for  path="/proc/sys/kernel/cap_last_cap" dev="proc" ino=72572 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc:s0 tclass=file permissive=0 app=com.psiphon3
+12-07 01:25:08.798 12315 12315 W DefaultDispatch: type=1400 audit(0.0:313): avc:  denied  { read } for  name="cap_last_cap" dev="proc" ino=72572 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc:s0 tclass=file permissive=0 app=com.psiphon3
+12-07 01:25:08.811   541  1738 I WindowManager: WIN DEATH: Window{33b0105 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity}
+12-07 01:25:08.811   541  1738 W InputManager-JNI: Input channel object '33b0105 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity (client)' was disposed without first being removed with the input manager!
+12-07 01:25:08.812   541  1661 I ImeTracker: com.psiphon3:3cfe5075: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-07 01:25:08.812   541  3315 I ActivityManager: Process com.psiphon3 (pid 11587) has died: fg  TOP 
+12-07 01:25:08.812   541  1661 I ImeTracker: com.psiphon3:3cfe5075: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-07 01:25:08.860   541   562 W WindowManager: Failed to deliver inset control state change to w=Window{33b0105 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity EXITING}
+12-07 01:25:08.950 12372 12372 F DEBUG   : Cmdline: com.psiphon3:vpn
+12-07 01:25:08.950 12372 12372 F DEBUG   : pid: 12315, tid: 12363, name: DefaultDispatch  >>> com.psiphon3:vpn <<<
+12-07 01:25:08.951 12372 12372 F DEBUG   : signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-07 01:25:08.973   541   558 V WindowManager:     info={id=48 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{5a683f3 Task{ce89403 #12 type=standard I=se.leap.riseupvpn/se.leap.bitmaskclient.base.StartActivity}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=12)/@0xfa7e12d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{5503269 Task{9a4a1a7 #18 type=standard I=com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity}}} m=CLOSE f=NONE leash=Surface(name=Task=18)/@0xacf7133 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-07 01:25:08.974   541  1661 I ActivityManager: Process com.psiphon3:vpn (pid 12315) has died: prcp FGS 
+12-07 01:25:08.977   541  1661 W ActivityManager: Scheduling restart of crashed service com.psiphon3/ca.psiphon.library.PsiphonVpnService in 1000ms for start-requested
+12-07 01:25:08.995   541   562 W WindowManager: Failed to deliver inset control state change to w=Window{33b0105 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity EXITING}
+12-07 01:25:09.292   541   561 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{e7eba66 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity t18 f} isExiting}
+12-07 01:25:09.494   541  2333 W WindowManager: Exception thrown during dispatchAppVisibility Window{33b0105 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity EXITING}
+12-07 01:25:09.983   541   571 I ActivityManager: Start proc 12389:com.psiphon3:vpn/u0a192 for service {com.psiphon3/ca.psiphon.library.PsiphonVpnService}
+12-07 01:25:09.999 12389 12389 I om.psiphon3:vpn: Using CollectorTypeCC GC.
+12-07 01:25:10.000 12389 12389 W om.psiphon3:vpn: Unexpected CPU variant for x86: x86_64.
+12-07 01:25:10.000 12389 12389 W om.psiphon3:vpn: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-07 01:25:10.053 12389 12389 E om.psiphon3:vpn: Not starting debugger since process cannot load the jdwp agent.
+12-07 01:25:10.081 12389 12389 D nativeloader: Configuring clns-6 for other apk /data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/lib/arm64:/data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.psiphon3
+12-07 01:25:10.088 12389 12389 V GraphicsEnvironment: ANGLE GameManagerService for com.psiphon3: false
+12-07 01:25:10.088 12389 12389 V GraphicsEnvironment: com.psiphon3 is not listed in per-application setting
+12-07 01:25:10.097   541   571 I ActivityManager: Start proc 12409:com.psiphon3/u0a192 for content provider {com.psiphon3/ca.psiphon.library.logging.LoggingContentProvider}
+12-07 01:25:10.109   416   416 I WVCdm-DrmFactory: [app][com.psiphon3] calling virtual ::ndk::ScopedAStatus wvdrm::hardware::drm::widevine::WVDrmFactory::createDrmPlugin(const Uuid &, const string &, std::shared_ptr< ::aidl::android::hardware::drm::IDrmPlugin> *)
+12-07 01:25:10.122 12409 12409 I com.psiphon3: Using CollectorTypeCC GC.
+12-07 01:25:10.123 12409 12409 W com.psiphon3: Unexpected CPU variant for x86: x86_64.
+12-07 01:25:10.123 12409 12409 W com.psiphon3: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-07 01:25:10.178 12409 12409 E com.psiphon3: Not starting debugger since process cannot load the jdwp agent.
+12-07 01:25:10.197 12389 12436 F libc    : Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 12436 (DefaultDispatch), pid 12389 (om.psiphon3:vpn)
+12-07 01:25:10.213 12409 12409 D nativeloader: Configuring clns-6 for other apk /data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/lib/arm64:/data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.psiphon3
+12-07 01:25:10.220 12409 12409 V GraphicsEnvironment: ANGLE GameManagerService for com.psiphon3: false
+12-07 01:25:10.220 12409 12409 V GraphicsEnvironment: com.psiphon3 is not listed in per-application setting
+12-07 01:25:10.316 12441 12441 F DEBUG   : Cmdline: com.psiphon3:vpn
+12-07 01:25:10.317 12441 12441 F DEBUG   : pid: 12389, tid: 12436, name: DefaultDispatch  >>> com.psiphon3:vpn <<<
+12-07 01:25:10.317 12441 12441 F DEBUG   : signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-07 01:25:10.330   541  3315 I ActivityManager: Process com.psiphon3:vpn (pid 12389) has died: prcp FGS 
+12-07 01:25:10.331   541  3315 W ActivityManager: Scheduling restart of crashed service com.psiphon3/ca.psiphon.library.PsiphonVpnService in 3600000ms for start-requested
+12-07 01:25:15.845 12409 12485 D ProfileInstaller: Skipping profile installation for com.psiphon3
+12-07 01:25:48.485   541   632 D ActivityManager: freezing 12409 com.psiphon3
+12-07 01:25:55.666   541   885 I ActivityManager: Force stopping com.psiphon3 appid=10192 user=0: clear data
+12-07 01:25:55.667   541   885 I ActivityManager: Killing 12409:com.psiphon3/u0a192 (adj 905): stop com.psiphon3 due to clear data
+12-07 01:25:55.669   541   885 I ActivityManager:   Force stopping service ServiceRecord{7bf6f95 u0 com.psiphon3/ca.psiphon.library.PsiphonVpnService}
+12-07 01:25:55.672   541   570 I ActivityManager: Force stopping com.psiphon3 appid=10192 user=-1: clearApplicationUserData
+12-07 01:25:55.673   541  3165 V ActivityManager: Got obituary of 12409:com.psiphon3
+12-07 01:25:55.735  1131  1131 D CarrierSvcBindHelper: onHandleForceStop: [com.psiphon3]
+12-07 01:25:55.762  1645  2465 D MediaProvider: Deleted 0 Android/media items belonging to com.psiphon3 on /data/user/0/com.google.android.providers.media.module/databases/external.db
+12-07 01:25:55.763  1645  2465 D MediaGrants: Removed 0 media_grants for 0 user for com.psiphon3. Reason: Package orphaned
+12-07 01:25:55.767  5521  5629 I Icing   : doRemovePackageData com.psiphon3
+12-07 01:25:55.773   900   900 D PersistedStoragePackageUninstalledReceiver: Received android.intent.action.PACKAGE_DATA_CLEARED for com.psiphon3 for u0

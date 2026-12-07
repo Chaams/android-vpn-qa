@@ -1,0 +1,745 @@
+--------- beginning of main
+D/AndroidRuntime(10440): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+I/AndroidRuntime(10440): Using default boot image
+I/AndroidRuntime(10440): Leaving lock profiling enabled
+I/app_process(10440): Core platform API reporting enabled, enforcing=false
+I/app_process(10440): Using CollectorTypeCC GC.
+D/nativeloader(10440): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+D/app_process(10440): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+D/app_process(10440): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+W/app_process(10440): Unexpected CPU variant for x86: x86_64.
+W/app_process(10440): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+D/AndroidRuntime(10440): Calling main entry com.android.commands.monkey.Monkey
+W/Monkey  (10440): args: [-p, com.psiphon3, -c, android.intent.category.LAUNCHER, 1]
+W/Monkey  (10440):  arg: "-p"
+W/Monkey  (10440):  arg: "com.psiphon3"
+W/Monkey  (10440):  arg: "-c"
+W/Monkey  (10440):  arg: "android.intent.category.LAUNCHER"
+W/Monkey  (10440):  arg: "1"
+W/Monkey  (10440): data="com.psiphon3"
+W/Monkey  (10440): data="android.intent.category.LAUNCHER"
+--------- beginning of system
+W/ActivityManager(  541): registerReceiverWithFeature: no app for null
+W/System  (10440): No Compatibility callbacks set! Querying change 263076149
+W/System  (10440): No Compatibility callbacks set! Querying change 263076149
+W/System  (10440): No Compatibility callbacks set! Querying change 263076149
+D/CompatibilityChangeReporter(  541): Compat change id reported: 265464455; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 265452344; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 266124927; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 265451093; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 265456536; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 255940284; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 236283604; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 263959004; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 264304459; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 264301586; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 254631730; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 273509367; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 263259275; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 174042980; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 174042936; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 181136395; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 194480991; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 205907456; UID 10192; state: ENABLED
+V/WindowManagerShell(  899): Transition requested: android.os.BinderProxy@9733a3a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10a00000 cmp=com.psiphon3/ca.psiphon.psiphon4.MainActivity } baseActivity=ComponentInfo{com.psiphon3/ca.psiphon.psiphon4.MainActivity} topActivity=ComponentInfo{com.psiphon3/ca.psiphon.psiphon4.MainActivity} origActivity=null realActivity=ComponentInfo{com.psiphon3/ca.psiphon.psiphon4.MainActivity} numActivities=1 lastActiveTime=1256635 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@4a9a6eb} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{1d9dc48 ca.psiphon.psiphon4.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+D/CompatibilityChangeReporter(  541): Compat change id reported: 194833441; UID 10192; state: ENABLED
+I/ActivityTaskManager(  541): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.psiphon3/ca.psiphon.psiphon4.MainActivity} with LAUNCH_MULTIPLE from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+I/Monkey  (10440): Events injected: 1
+D/EipFragment( 8538): onPause
+D/ActivityManager(  541): quick sync unfreeze 6216 for 1
+D/ActivityManager(  541): sync unfroze 6216 com.psiphon3 for 1
+I/Monkey  (10440): ## Network stats: elapsed time=21ms (0ms mobile, 0ms wifi, 21ms not connected)
+I/AiAiEcho( 1648): Settings changed for uri: content://settings/secure/device_state_rotation_lock
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+I/app_process(10440): System.exit called, status: 0
+I/AndroidRuntime(10440): VM exiting with result code 0.
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+W/PageIndicator(  899): Total number of pages invalid: 0. Assuming 1 page.
+I/BpBinder(  420): onLastStrongRef automatically unlinking death recipients: 
+D/ActivityManager(  541): sync unfroze 9816 com.google.android.dialer for 6
+I/AiAiEcho( 1648): Settings changed for uri: content://settings/secure/device_state_rotation_lock
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+I/AiAiEcho( 1648): Settings changed for uri: content://settings/secure/device_state_rotation_lock
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+W/PageIndicator(  899): Total number of pages invalid: 0. Assuming 1 page.
+D/WindowManagerShell(  899): onActivityRestartAttempt: ComponentInfo{com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity}
+D/CompatibilityChangeReporter(  541): Compat change id reported: 168419799; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 273564678; UID 10192; state: DISABLED
+W/PageIndicator(  899): Total number of pages invalid: 0. Assuming 1 page.
+V/SnapshotDrawerUtils(  899): Drawing snapshot surface sizeMismatch=true
+I/DialerTimeKeeperDbRefreshingWorker( 9816): com.android.dialer.timekeeper.impl.worker.TimeKeeperDbRefreshingWorker.startWork:64 enter
+D/EGL_emulation( 8538): app_time_stats: avg=2966.55ms min=11.56ms max=58961.29ms count=20
+I/WM-WorkerWrapper( 9816): Worker result SUCCESS for Work [ id=f91c7532-7a87-4865-ac96-15a3fb37f888, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.timekeeper.impl.worker.TimeKeeperDbRefreshingWorker } ]
+V/WindowManagerShell(  899): onTransitionReady android.os.BinderProxy@9733a3a: {id=34 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@d420863} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0x3d474f4 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@33dec60} m=TO_BACK f=NONE leash=Surface(name=Task=12)/@0x5d0541d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+V/WindowManager(  541): Sent Transition #34 createdAt=12-07 01:17:57.632 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10a00000 cmp=com.psiphon3/ca.psiphon.psiphon4.MainActivity } baseActivity=ComponentInfo{com.psiphon3/ca.psiphon.psiphon4.MainActivity} topActivity=ComponentInfo{com.psiphon3/ca.psiphon.psiphon4.MainActivity} origActivity=null realActivity=ComponentInfo{com.psiphon3/ca.psiphon.psiphon4.MainActivity} numActivities=1 lastActiveTime=1256635 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{34427ff Task{b08c217 #13 type=standard A=10192:com.psiphon3.deeplink}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{66ee9cc ca.psiphon.psiphon4.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+V/WindowManagerShell(  899): Playing animation for (#34)android.os.BinderProxy@9733a3a@0
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.transition.DefaultMixedHandler@a067a08
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@82095a1
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@efcf3c6
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.recents.RecentsTransitionHandler@51e4f87
+V/ShellRecents(  899): RecentsTransitionHandler.startAnimation: no controller found
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.pip.PipTransition@38d2eb4
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.splitscreen.StageCoordinator@a8feadd
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.transition.RemoteTransitionHandler@cc48652
+V/WindowManagerShell(  899): Transition doesn't have explicit remote, search filters for match for {id=34 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@d420863} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0x3d474f4 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@33dec60} m=TO_BACK f=NONE leash=Surface(name=Task=12)/@0x5d0541d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+V/WindowManager(  541):     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+V/WindowManagerShell(  899):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@4cf2409, appThread = android.app.IApplicationThread$Stub$Proxy@123460e, debugName = LauncherToDream }}
+V/WindowManagerShell(  899):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@831482f, appThread = android.app.IApplicationThread$Stub$Proxy@4543e3c, debugName = QuickstepLaunchHome }}
+V/WindowManager(  541):     info={id=34 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{b6c02e7 Task{700d4b8 #9 type=standard I=com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0xefa610b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{5a683f3 Task{ce89403 #12 type=standard I=se.leap.riseupvpn/se.leap.bitmaskclient.base.StartActivity}}} m=TO_BACK f=NONE leash=Surface(name=Task=12)/@0xfa7e12d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+V/WindowManagerShell(  899):  Delegate animation for #34 to null
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.transition.DefaultTransitionHandler@dd7a87f
+V/WindowManagerShell(  899): start default transition animation, info = {id=34 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@d420863} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=9)/@0x3d474f4 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@33dec60} m=TO_BACK f=NONE leash=Surface(name=Task=12)/@0x5d0541d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+D/CompatibilityChangeReporter(  541): Compat change id reported: 135634846; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 177438394; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 135772972; UID 10192; state: DISABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 135754954; UID 10192; state: ENABLED
+V/WindowManagerShell(  899): loadAnimation: anim=android.view.animation.AnimationSet@642c7bf animAttr=0x9 type=OPEN isEntrance=false
+D/CompatibilityChangeReporter(  541): Compat change id reported: 143937733; UID 10192; state: ENABLED
+V/WindowManagerShell(  899): loadAnimation: anim=android.view.animation.AnimationSet@72ea5ea animAttr=0x8 type=OPEN isEntrance=true
+V/WindowManagerShell(  899):  animated by com.android.wm.shell.transition.DefaultTransitionHandler@dd7a87f
+D/Zygote  (  355): Forked child process 10463
+I/ActivityManager(  541): Start proc 10463:com.psiphon3:vpn/u0a192 for service {com.psiphon3/ca.psiphon.library.PsiphonVpnService}
+W/OpenGLRenderer( 6216): Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+W/OpenGLRenderer( 6216): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+I/om.psiphon3:vpn(10463): Using CollectorTypeCC GC.
+W/om.psiphon3:vpn(10463): Unexpected CPU variant for x86: x86_64.
+W/om.psiphon3:vpn(10463): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+I/ndk_translation(10463): Initialized NDK translation (aarch64), version 0.2.3
+E/om.psiphon3:vpn(10463): Not starting debugger since process cannot load the jdwp agent.
+D/CompatibilityChangeReporter(  541): Compat change id reported: 261072174; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter(10463): Compat change id reported: 171979766; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter(10463): Compat change id reported: 242716250; UID 10192; state: ENABLED
+D/ApplicationLoaders(10463): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+D/ApplicationLoaders(10463): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+E/OpenGLRenderer( 6216): Unable to match the desired swap behavior.
+D/nativeloader(10463): Configuring clns-6 for other apk /data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/lib/arm64:/data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.psiphon3
+V/GraphicsEnvironment(10463): Currently set values for:
+V/GraphicsEnvironment(10463):   angle_gl_driver_selection_pkgs=[]
+V/GraphicsEnvironment(10463):   angle_gl_driver_selection_values=[]
+V/GraphicsEnvironment(10463): ANGLE GameManagerService for com.psiphon3: false
+V/GraphicsEnvironment(10463): com.psiphon3 is not listed in per-application setting
+V/GraphicsEnvironment(10463): Neither updatable production driver nor prerelease driver is supported.
+I/ActivityManager(  541): Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 10463
+D/CompatibilityChangeReporter(  541): Compat change id reported: 161145287; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter(10463): Compat change id reported: 263076149; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter(10463): Compat change id reported: 160794467; UID 10192; state: ENABLED
+D/CompatibilityChangeReporter(  541): Compat change id reported: 170668199; UID 10192; state: ENABLED
+I/DrmHalHidl(10463): No hidl drm factories found
+I/hwservicemanager(  155): getTransport: Cannot find entry android.hardware.drm@1.0::IDrmFactory/default in either framework or device VINTF manifest.
+E/DrmHalHidl(10463): Failed to find passthrough drm factories
+--------- beginning of kernel
+I/servicemanager(    0): Since 'android.hardware.drm.IDrmFactory/clearkey' could not be found, trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+I/init    (    0): starting service 'vendor.drm-clearkey-service'...
+I/init    (    0): ... started service 'vendor.drm-clearkey-service' has pid 10501
+I/init    (    0): Control message: Processed ctl.interface_start for 'aidl/android.hardware.drm.IDrmFactory/clearkey' from pid: 153 (/system/bin/servicemanager)
+E/ndk_translation( 6216): Undefined instruction 0xd53be001 at 0x0000703322f9f068
+--------- beginning of crash
+F/libc    ( 6216): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 10482 (DefaultDispatch), pid 6216 (com.psiphon3)
+I/AidlLazyServiceRegistrar(10501): Registering service android.hardware.drm.IDrmFactory/clearkey
+W/NotificationHistory(  541): Attempted to add notif for locked/gone/disabled user 0
+I/servicemanager(    0): Found android.hardware.drm.IDrmFactory/clearkey in device VINTF manifest.
+I/BpBinder(    0): onLastStrongRef automatically unlinking death recipients:
+I/DrmUtils(10463): found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
+I/DrmUtils(10463): found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
+I/WVCdm-DrmFactory(  416): [app][com.psiphon3] calling virtual ::ndk::ScopedAStatus wvdrm::hardware::drm::widevine::WVDrmFactory::createDrmPlugin(const Uuid &, const string &, std::shared_ptr< ::aidl::android::hardware::drm::IDrmPlugin> *)
+D/WVCdm   (  416): Instantiating CDM.
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+E/ndk_translation(10463): Undefined instruction 0xd53be001 at 0x000070336838d068
+F/libc    (10463): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 10507 (DefaultDispatch), pid 10463 (om.psiphon3:vpn)
+D/WVCdm   (  416): [cdm_engine.cpp(581):QueryStatus] security_level = Default, query_token = WidevineCdmVersion
+I/WVCdm   (  416): [file_utils.cpp(38):Exists] stat failed: ENOENT
+I/WVCdm   (  416): [oemcrypto_adapter_dynamic.cpp(837):Initialize] Level 3 Build Info (v18): {"soc_vendor":"L3_28615","soc_model":"X86 64 bit","ta_ver":"18.1.0+May  1 2023_06:32:45_","uses_opk":false,"tee_os":"none","tee_os_ver":"0.0.0","form_factor":"L3","implementer":"Widevine","fused":false}
+I/WVCdm   (  416): [(0):] Level3 Library 28615 May  1 2023 06:32:45
+I/WVCdm   (  416): [oemcrypto_adapter_dynamic.cpp(851):Initialize] L3 Initialized. Trying L1.
+W/WVCdm   (  416): [oemcrypto_adapter_dynamic.cpp(864):Initialize] Could not load oemcrypto from path liboemcrypto.so.  dlopen failed: library "liboemcrypto.so" not found
+W/WVCdm   (  416): [oemcrypto_adapter_dynamic.cpp(868):Initialize] Could not load oemcrypto. Falling back to L3.
+E/WVCdm   (  416): [oemcrypto_adapter_dynamic.cpp(1337):ValidateOrInstallL1KeyboxOrCert] L1 not initialized. Falling back to L3
+I/WVCdm   (  416): [file_utils.cpp(38):Exists] stat failed: ENOENT
+W/WVCdm   (  416): [oemcrypto_adapter_dynamic.cpp(1549):OEMCrypto_InitializeAndCheckKeybox] Keybox error: 25. Falling back to L3.
+I/WVCdm   (  416): [oemcrypto_adapter_dynamic.cpp(900):Level1Terminate] L1 Terminate not needed
+D/WVCdm   (  416): [crypto_session.cpp(439):CacheVersion] OEMCrypto version (default security level): 18.1
+D/WVCdm   (  416): [crypto_session.cpp(448):CacheVersion] OEMCrypto version (L3 security level): 18.1
+D/WVCdm   (  416): [cdm_engine.cpp(581):QueryStatus] security_level = Default, query_token = DeviceID
+D/WVCdm   (  416): [crypto_session.cpp(891):Open] Opening crypto session: requested_security_level = Default
+D/WVCdm   (  416): [cdm_usage_table.cpp(162):Init] security_level = L3
+D/WVCdm   (  416): [cdm_usage_table.cpp(501):DetermineTableCapacity] capacity = unlimited, security_level = L3
+W/DefaultDispatch( 6216): type=1400 audit(0.0:281): avc:  denied  { getattr } for  path="/proc/sys/kernel/cap_last_cap" dev="proc" ino=72572 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc:s0 tclass=file permissive=0 app=com.psiphon3
+I/WVCdm   (  416): [cdm_usage_table.cpp(203):RestoreTable] Found usage table to restore: entry_count = 0
+W/DefaultDispatch( 6216): type=1400 audit(0.0:282): avc:  denied  { read } for  name="cap_last_cap" dev="proc" ino=72572 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc:s0 tclass=file permissive=0 app=com.psiphon3
+I/WVCdm   (  416): [file_utils.cpp(38):Exists] stat failed: ENOENT
+E/WVCdm   (  416): [wv_content_decryption_module.cpp(556):GetCurrentMetricsInternal] Cdm Identifier not found
+E/WVCdm   (  416): [wv_content_decryption_module.cpp(639):CloseCdm] Cdm Identifier not found
+E/WVCdm   (  416): Failed to close cdm. status 12
+E/ndk_translation(10463): Undefined instruction 0xd53be001 at 0x000070336838d068
+I/WVCdm   (  416): [(0):] L3 Terminate.
+D/LocalImageResolver(  899): Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+D/LocalImageResolver(  899): Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+E/ndk_translation( 6216): Undefined instruction 0xd5380000 at 0x0000703323734000
+I/crash_dump64(10515): obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+I/tombstoned(  213): received crash request for pid 10507
+I/crash_dump64(10515): performing dump of process 10463 (target tid = 10507)
+I/crash_dump64(10518): obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+I/tombstoned(  213): received crash request for pid 10482
+I/tombstoned(  213): enqueueing crash request for pid 10482
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+W/system_server(  541): Failed to determine oat file name for dex location /data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/base.apk: Dalvik cache directory does not exist
+W/ziparchive(  541): Unable to open '/data/app/~~4-sgaIObi1rddYu20dMnAQ==/com.psiphon3--qjzaLmlvsF-N_vraXJjVw==/base.dm': No such file or directory
+I/ActivityTaskManager(  541): Displayed com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity for user 0: +680ms
+V/WindowManagerShell(  899): Transition animation finished (aborted=false), notifying core (#34)android.os.BinderProxy@9733a3a@0
+V/WindowManager(  541): Finish Transition #34: created at 12-07 01:17:57.632 collect-started=0.043ms request-sent=3.739ms started=5.927ms ready=93.562ms sent=162.258ms finished=684.256ms
+V/WindowManagerShell(  899): Track 0 became idle
+V/WindowManagerShell(  899): All active transition animations finished
+D/LocalImageResolver(  899): Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+D/LocalImageResolver(  899): Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+D/EGL_emulation(  899): app_time_stats: avg=59.32ms min=2.81ms max=349.92ms count=16
+D/LocalImageResolver(  899): Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+D/LocalImageResolver(  899): Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+D/CompatibilityChangeReporter(  541): Compat change id reported: 214016041; UID 10192; state: ENABLED
+I/ImeTracker(  541): com.psiphon3:1cd292ae: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+I/ImeTracker(  541): com.psiphon3:1cd292ae: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.onFinishInput():3227 
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.psiphon3 fieldId=0 fieldName=null extras=null}, false)
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+I/logd    (    0): logdr: UID=10192 GID=10192 PID=10515 n tail=500 logMask=8 pid=10463 start=0ns deadline=0ns
+I/logd    (    0): logdr: UID=10192 GID=10192 PID=10515 n tail=500 logMask=1 pid=10463 start=0ns deadline=0ns
+F/DEBUG   (10515): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+F/DEBUG   (10515): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+F/DEBUG   (10515): Revision: '0'
+F/DEBUG   (10515): ABI: 'x86_64'
+F/DEBUG   (10515): Timestamp: 2026-12-07 01:17:58.243800150+0100
+F/DEBUG   (10515): Process uptime: 2s
+F/DEBUG   (10515): Cmdline: com.psiphon3:vpn
+F/DEBUG   (10515): pid: 10463, tid: 10507, name: DefaultDispatch  >>> com.psiphon3:vpn <<<
+F/DEBUG   (10515): uid: 10192
+F/DEBUG   (10515): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+F/DEBUG   (10515):     rax 0000000000000000  rbx 000070367ea16050  rcx 00007036818caf77  rdx 0000000000000004
+F/DEBUG   (10515):     r8  0000000000000001  r9  0000000000000001  r10 00007ffc61bca0a0  r11 0000000000000206
+F/DEBUG   (10515):     r12 0000000000000700  r13 000000000000000c  r14 0000000000000012  r15 000070336838d068
+F/DEBUG   (10515):     rdi 00000000000028df  rsi 000000000000290b
+F/DEBUG   (10515):     rbp 000070367ea16050  rsp 000070331c123838  rip 00007036818caf77
+F/DEBUG   (10515): 2 total frames
+F/DEBUG   (10515): backtrace:
+F/DEBUG   (10515):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+F/DEBUG   (10515):       #01 pc 00000000003e3e69  <anonymous:703377632000>
+E/tombstoned(  213): Tombstone written to: tombstone_02
+I/crash_dump64(10518): performing dump of process 6216 (target tid = 10482)
+I/BootReceiver(  541): Copying /data/tombstones/tombstone_02 to DropBox (SYSTEM_TOMBSTONE)
+I/DropBoxManagerService(  541): add tag=SYSTEM_TOMBSTONE isTagEnabled=true flags=0x6
+I/init    (    0): Untracked pid 10515 exited with status 0
+I/init    (    0): Untracked pid 10515 did not have an associated service entry and will not be reaped
+I/DropBoxManagerService(  541): add tag=data_app_native_crash isTagEnabled=true flags=0x2
+I/ActivityManager(  541): Process com.psiphon3:vpn (pid 10463) has died: vis BTOP
+W/ActivityManager(  541): Scheduling restart of crashed service com.psiphon3/ca.psiphon.library.PsiphonVpnService in 1000ms for connection
+I/Zygote  (  355): Process 10463 exited due to signal 4 (Illegal instruction)
+I/init    (    0): Untracked pid 10521 exited with status 0
+I/init    (    0): Untracked pid 10521 did not have an associated service entry and will not be reaped
+I/libprocessgroup(  541): Successfully killed process cgroup uid 10192 pid 10463 in 8ms
+I/DropBoxManagerService(  541): add tag=SYSTEM_TOMBSTONE_PROTO_WITH_HEADERS isTagEnabled=true flags=0x4
+I/logd    (    0): logdr: UID=10192 GID=10192 PID=10518 n tail=500 logMask=8 pid=6216 start=0ns deadline=0ns
+I/logd    (    0): logdr: UID=10192 GID=10192 PID=10518 n tail=500 logMask=1 pid=6216 start=0ns deadline=0ns
+F/DEBUG   (10518): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+F/DEBUG   (10518): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+F/DEBUG   (10518): Revision: '0'
+F/DEBUG   (10518): ABI: 'x86_64'
+F/DEBUG   (10518): Timestamp: 2026-12-07 01:17:58.456585406+0100
+F/DEBUG   (10518): Process uptime: 1161s
+F/DEBUG   (10518): Cmdline: com.psiphon3
+F/DEBUG   (10518): pid: 6216, tid: 10482, name: DefaultDispatch  >>> com.psiphon3 <<<
+F/DEBUG   (10518): uid: 10192
+F/DEBUG   (10518): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+F/DEBUG   (10518):     rax 0000000000000000  rbx 0000703365b80050  rcx 00007036818caf77  rdx 0000000000000004
+F/DEBUG   (10518):     r8  0000000000000001  r9  0000000000000001  r10 00007ffc61bca0a0  r11 0000000000000206
+F/DEBUG   (10518):     r12 0000000000000700  r13 000000000000000c  r14 0000000000000012  r15 0000703322f9f068
+F/DEBUG   (10518):     rdi 0000000000001848  rsi 00000000000028f2
+F/DEBUG   (10518):     rbp 0000703365b80050  rsp 00007033524a1838  rip 00007036818caf77
+F/DEBUG   (10518): 2 total frames
+F/DEBUG   (10518): backtrace:
+F/DEBUG   (10518):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+F/DEBUG   (10518):       #01 pc 000000000004a389  <anonymous:703346fe3000>
+E/tombstoned(  213): Tombstone written to: tombstone_03
+W/ActivityTaskManager(  541):   Force finishing activity com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity
+V/WindowManagerShell(  899): Transition requested: android.os.BinderProxy@bb9c465 TransitionRequestInfo { type = CLOSE, triggerTask = null, remoteTransition = null, displayChange = null }
+I/BootReceiver(  541): Copying /data/tombstones/tombstone_03 to DropBox (SYSTEM_TOMBSTONE)
+I/DropBoxManagerService(  541): add tag=SYSTEM_TOMBSTONE isTagEnabled=true flags=0x6
+I/DropBoxManagerService(  541): add tag=data_app_native_crash isTagEnabled=true flags=0x2
+I/init    (    0): Untracked pid 10518 exited with status 0
+I/init    (    0): Untracked pid 10518 did not have an associated service entry and will not be reaped
+I/DropBoxManagerService(  541): add tag=SYSTEM_TOMBSTONE_PROTO_WITH_HEADERS isTagEnabled=true flags=0x4
+I/init    (    0): Untracked pid 10523 exited with status 0
+I/init    (    0): Untracked pid 10523 did not have an associated service entry and will not be reaped
+I/BpBinder(  420): onLastStrongRef automatically unlinking death recipients: 
+I/ActivityManager(  541): Process com.psiphon3 (pid 6216) has died: fg  TOP 
+I/libprocessgroup(  541): Successfully killed process cgroup uid 10192 pid 6216 in 0ms
+I/WindowManager(  541): WIN DEATH: Window{eade991 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity}
+W/InputManager-JNI(  541): Input channel object 'eade991 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity (client)' was disposed without first being removed with the input manager!
+I/binder  (    0): undelivered TRANSACTION_COMPLETE
+I/binder  (    0): undelivered transaction 975924, process died.
+I/binder  (    0): undelivered transaction 975957, process died.
+I/binder  (    0): undelivered transaction 975929, process died.
+D/DisplayManagerService(  541): Drop pending events for gone uid 10192
+I/ImeTracker(  541): com.psiphon3:51a37dce: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+I/ImeTracker(  541): com.psiphon3:51a37dce: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/Zygote  (  355): Process 6216 exited due to signal 4 (Illegal instruction)
+D/BtGatt.ScanManager( 8809): uid 10130 isForeground true scanMode -1
+D/BtGatt.ScanManager( 8809): uid 10130 isForeground true scanMode -1
+W/AppSearchIcing(  541): icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+I/A       ( 1840): onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=63, right=0, bottom=0}
+I/A       ( 1840): onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=63, right=0, bottom=0}
+D/OneSearchSuggestProvider( 1177): Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=25, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@af482b2
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+W/WindowManager(  541): Failed to deliver inset control state change to w=Window{eade991 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity EXITING}
+W/WindowManager(  541): android.os.DeadObjectException
+W/WindowManager(  541): 	at android.os.BinderProxy.transactNative(Native Method)
+W/WindowManager(  541): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+W/WindowManager(  541): 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+W/WindowManager(  541): 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+W/WindowManager(  541): 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+W/WindowManager(  541): 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+W/WindowManager(  541): 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+W/WindowManager(  541): 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+W/WindowManager(  541): 	at com.android.server.wm.WindowAnimator.animate(WindowAnimator.java:202)
+W/WindowManager(  541): 	at com.android.server.wm.WindowAnimator.lambda$new$1(WindowAnimator.java:99)
+W/WindowManager(  541): 	at com.android.server.wm.WindowAnimator.$r8$lambda$aHNu1uhcqxihX5NZc4McDDQPAyw(WindowAnimator.java:0)
+W/WindowManager(  541): 	at com.android.server.wm.WindowAnimator$$ExternalSyntheticLambda1.doFrame(R8$$SyntheticClass:0)
+W/WindowManager(  541): 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1337)
+W/WindowManager(  541): 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1348)
+W/WindowManager(  541): 	at android.view.Choreographer.doCallbacks(Choreographer.java:952)
+W/WindowManager(  541): 	at android.view.Choreographer.doFrame(Choreographer.java:878)
+W/WindowManager(  541): 	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1322)
+W/WindowManager(  541): 	at android.os.Handler.handleCallback(Handler.java:958)
+W/WindowManager(  541): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+W/WindowManager(  541): 	at android.os.Looper.loopOnce(Looper.java:205)
+W/WindowManager(  541): 	at android.os.Looper.loop(Looper.java:294)
+W/WindowManager(  541): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/WindowManager(  541): 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+E/OpenGLRenderer( 1840): Unable to match the desired swap behavior.
+E/OpenGLRenderer( 1177): Unable to match the desired swap behavior.
+I/A       ( 1840): Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+I/A       ( 1840): Using proto config with mendel
+W/A       ( 1840): Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+I/A       ( 1840): Using proto config with mendel
+I/MicroDetectionState( 1840): Should stop hotword detection immediately - true
+I/A       ( 1840): Using proto config with mendel
+I/A       ( 1840): Using proto config with mendel
+D/SearchTargetUtil( 1177):  query= size=0
+V/WindowManager(  541): Sent Transition #35 createdAt=12-07 01:17:58.617 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, remoteTransition = null, displayChange = null }
+V/WindowManager(  541):     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+V/WindowManager(  541):     info={id=35 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{b89ce94 Task{8e7571d #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x6f9cf0e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{b6c02e7 Task{700d4b8 #9 type=standard I=com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity}}} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0xefa610b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{7afed5a token=android.os.Binder@f1f9276})/@0x55b2b1e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+V/WindowManagerShell(  899): onTransitionReady android.os.BinderProxy@bb9c465: {id=35 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@2afcb06} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x30d953a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@15975c7} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x51c65eb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{7afed5a token=android.os.Binder@f1f9276})/@0x2e72f48 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+V/WindowManagerShell(  899): Playing animation for (#35)android.os.BinderProxy@bb9c465@0
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.transition.DefaultMixedHandler@a067a08
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@82095a1
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@efcf3c6
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.recents.RecentsTransitionHandler@51e4f87
+V/ShellRecents(  899): RecentsTransitionHandler.startAnimation: no controller found
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.pip.PipTransition@38d2eb4
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.splitscreen.StageCoordinator@a8feadd
+V/WindowManagerShell(  899):  try handler com.android.wm.shell.transition.RemoteTransitionHandler@cc48652
+V/WindowManagerShell(  899): Transition doesn't have explicit remote, search filters for match for {id=35 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@2afcb06} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x30d953a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@15975c7} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x51c65eb sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{7afed5a token=android.os.Binder@f1f9276})/@0x2e72f48 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+V/WindowManagerShell(  899):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@4cf2409, appThread = android.app.IApplicationThread$Stub$Proxy@123460e, debugName = LauncherToDream }}
+V/WindowManagerShell(  899):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@831482f, appThread = android.app.IApplicationThread$Stub$Proxy@4543e3c, debugName = QuickstepLaunchHome }}
+D/RemoteTransitionHandler(  899): Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@831482f, appThread = android.app.IApplicationThread$Stub$Proxy@4543e3c, debugName = QuickstepLaunchHome }}
+V/WindowManagerShell(  899):  Delegate animation for #35 to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@831482f, appThread = android.app.IApplicationThread$Stub$Proxy@4543e3c, debugName = QuickstepLaunchHome }
+V/WindowManagerShell(  899):  animated by com.android.wm.shell.transition.RemoteTransitionHandler@cc48652
+I/ImeTracker(  541): com.google.android.apps.nexuslauncher:b14eae1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+I/ImeTracker(  541): com.google.android.apps.nexuslauncher:b14eae1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.onFinishInput():3227 
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+I/GoogleInputMethodService( 1558): GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+W/WindowManager(  541): Failed to deliver inset control state change to w=Window{eade991 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity EXITING}
+W/WindowManager(  541): android.os.DeadObjectException
+W/WindowManager(  541): 	at android.os.BinderProxy.transactNative(Native Method)
+W/WindowManager(  541): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+W/WindowManager(  541): 	at android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:479)
+W/WindowManager(  541): 	at com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:3802)
+W/WindowManager(  541): 	at com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$3(InsetsStateController.java:343)
+W/WindowManager(  541): 	at com.android.server.wm.InsetsStateController.$r8$lambda$8yykPRG1GyNq_J17QvL9d5xANMc(InsetsStateController.java:0)
+W/WindowManager(  541): 	at com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda2.run(R8$$SyntheticClass:0)
+W/WindowManager(  541): 	at com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:294)
+W/WindowManager(  541): 	at com.android.server.wm.RootWindowContainer.performSurfacePlacementNoTrace(RootWindowContainer.java:811)
+W/WindowManager(  541): 	at com.android.server.wm.RootWindowContainer.performSurfacePlacement(RootWindowContainer.java:756)
+W/WindowManager(  541): 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacementLoop(WindowSurfacePlacer.java:177)
+W/WindowManager(  541): 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:126)
+W/WindowManager(  541): 	at com.android.server.wm.WindowSurfacePlacer.performSurfacePlacement(WindowSurfacePlacer.java:115)
+W/WindowManager(  541): 	at com.android.server.wm.WindowSurfacePlacer$Traverser.run(WindowSurfacePlacer.java:57)
+W/WindowManager(  541): 	at android.os.Handler.handleCallback(Handler.java:958)
+W/WindowManager(  541): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+W/WindowManager(  541): 	at android.os.Looper.loopOnce(Looper.java:205)
+W/WindowManager(  541): 	at android.os.Looper.loop(Looper.java:294)
+W/WindowManager(  541): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+W/WindowManager(  541): 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+V/WindowManagerShell(  899): Transition animation finished (aborted=false), notifying core (#35)android.os.BinderProxy@bb9c465@0
+V/WindowManager(  541): Finish Transition #35: created at 12-07 01:17:58.617 collect-started=0.019ms request-sent=0.091ms started=3.825ms ready=45.812ms sent=175.51ms finished=520.943ms
+W/WindowManager(  541): Exception thrown during dispatchAppVisibility Window{eade991 u0 com.psiphon3/ca.psiphon.psiphon4.FlutterMainActivity EXITING}
+W/WindowManager(  541): android.os.DeadObjectException
+W/WindowManager(  541): 	at android.os.BinderProxy.transactNative(Native Method)
+W/WindowManager(  541): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+W/WindowManager(  541): 	at android.view.IWindow$Stub$Proxy.dispatchAppVisibility(IWindow.java:546)
+W/WindowManager(  541): 	at com.android.server.wm.WindowState.sendAppVisibilityToClients(WindowState.java:3271)
+W/WindowManager(  541): 	at com.android.server.wm.WindowContainer.sendAppVisibilityToClients(WindowContainer.java:1221)
+W/WindowManager(  541): 	at com.android.server.wm.WindowToken.setClientVisible(WindowToken.java:409)
+W/WindowManager(  541): 	at com.android.server.wm.ActivityRecord.setClientVisible(ActivityRecord.java:6946)
+W/WindowManager(  541): 	at com.android.server.wm.ActivityRecord.postApplyAnimation(ActivityRecord.java:5637)
+W/WindowManager(  541): 	at com.android.server.wm.ActivityRecord.commitVisibility(ActivityRecord.java:5580)
+W/WindowManager(  541): 	at com.android.server.wm.Transition.finishTransition(Transition.java:1151)
+W/WindowManager(  541): 	at com.android.server.wm.TransitionController.finishTransition(TransitionController.java:868)
+W/WindowManager(  541): 	at com.android.server.wm.WindowOrganizerController.finishTransition(WindowOrganizerController.java:396)
+W/WindowManager(  541): 	at android.window.IWindowOrganizerController$Stub.onTransact(IWindowOrganizerController.java:286)
+W/WindowManager(  541): 	at com.android.server.wm.WindowOrganizerController.onTransact(WindowOrganizerController.java:181)
+W/WindowManager(  541): 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+W/WindowManager(  541): 	at android.os.Binder.execTransact(Binder.java:1275)
+I/Process (  541): Sending signal. PID: 6216 SIG: 9
+W/ActivityManager(  541): setHasOverlayUi called on unknown pid: 6216
+V/WindowManagerShell(  899): Track 0 became idle
+V/WindowManagerShell(  899): All active transition animations finished
+I/A       ( 1840): onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=63, right=0, bottom=0}
+I/A       ( 1840): onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=63, right=0, bottom=0}
+E/BpTransactionCompletedListener(  420): Failed to transact (-32)
+E/BpTransactionCompletedListener(  420): Failed to transact (-32)
+I/openvpn ( 8538): Line from managment >BYTECOUNT:123893,68840
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 123893,68840
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=49.54ms min=1.19ms max=780.97ms count=23
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+W/PageIndicator(  899): Total number of pages invalid: 0. Assuming 1 page.
+W/BatteryExternalStatsWorker(  541): error reading Bluetooth stats: 11
+D/TelephonyManager(  541): requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=1259058 mSleepTimeMs=0 mIdleTimeMs=1259046 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+I/netd    (  354): tetherGetStats() -> {[]} <0.48ms>
+I/AidlLazyServiceRegistrar(10501): Process has 1 (of 1 available) client(s) in use after notification android.hardware.drm.IDrmFactory/clearkey has clients: 1
+I/AidlLazyServiceRegistrar(10501): Process has 0 (of 1 available) client(s) in use after notification android.hardware.drm.IDrmFactory/clearkey has clients: 0
+I/AidlLazyServiceRegistrar(10501): Trying to shut down the service. No clients in use for any service in process.
+I/AidlLazyServiceRegistrar(10433): Process has 0 (of 1 available) client(s) in use after notification artd has clients: 0
+I/AidlLazyServiceRegistrar(10433): Trying to shut down the service. No clients in use for any service in process.
+I/servicemanager(    0): Notifying android.hardware.drm.IDrmFactory/clearkey they do (previously: don't) have clients when service is guaranteed to be in use
+I/servicemanager(    0): Notifying android.hardware.drm.IDrmFactory/clearkey they don't (previously: do) have clients when we now have no record of a client
+I/servicemanager(    0): Notifying artd they don't (previously: do) have clients when we now have no record of a client
+I/servicemanager(    0): Unregistering android.hardware.drm.IDrmFactory/clearkey
+I/BpBinder(    0): onLastStrongRef automatically unlinking death recipients:
+I/AidlLazyServiceRegistrar(10501): Unregistered all clients and exiting
+I/servicemanager(    0): Unregistering artd
+I/BpBinder(    0): onLastStrongRef automatically unlinking death recipients:
+I/init    (    0): Service 'vendor.drm-clearkey-service' (pid 10501) exited with status 0 oneshot service took 2.294000 seconds in background
+I/init    (    0): Sending signal 9 to service 'vendor.drm-clearkey-service' (pid 10501) process group...
+I/AidlLazyServiceRegistrar(10433): Unregistered all clients and exiting
+I/libprocessgroup(    0): Successfully killed process cgroup uid 1013 pid 10501 in 0ms
+I/init    (    0): Service 'artd' (pid 10433) exited with status 0 oneshot service took 9.249000 seconds in background
+I/init    (    0): Sending signal 9 to service 'artd' (pid 10433) process group...
+I/libprocessgroup(    0): Successfully killed process cgroup uid 1082 pid 10433 in 0ms
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+W/resolv  (  354): SSL_connect ssl error =5, mark 0xf006c: Connection refused
+W/resolv  (  354): TLS Handshake failed
+W/resolv  (  354): query failed
+W/resolv  (  354): validateDnsTlsServer returned 0 for 10.0.2.3
+W/resolv  (  354): Validation failed
+E/TaskPersister(  541): File error accessing recents directory (directory doesn't exist?).
+I/openvpn ( 8538): Line from managment >BYTECOUNT:123893,68840
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 123893,68840
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=699.59ms min=66.41ms max=1782.10ms count=3
+W/ProcessStats(  541): Tracking association SourceState{19e3a79 com.google.android.gms/10130 BTop #12834} whose proc state 2 is better than process ProcessState{6906d3a com.google.android.gms.persistent/10130 pkg=com.google.android.gms} proc state 4 (658 skipped)
+D/TaplEvents( 1177): Main / Touch event: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=130.0, y[0]=2192.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1261784, downTime=1261784, deviceId=-1, source=0x1002, displayId=0, eventId=-171248302 }
+D/TaplEvents( 1177): TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_DOWN, actionButton=0, id[0]=0, x[0]=130.0, y[0]=2192.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1261784, downTime=1261784, deviceId=-1, source=0x1002, displayId=0, eventId=-171248302 }
+I/DropBoxManagerService(  541): add tag=system_app_strictmode isTagEnabled=true flags=0x2
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124340,69032
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124340,69032
+D/TaplEvents( 1177): Main / Touch event: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=780.0, y[0]=2192.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1262186, downTime=1261784, deviceId=-1, source=0x1002, displayId=0, eventId=-759600535 }
+D/TaplEvents( 1177): TIS / TouchInteractionService.onInputEvent: MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=780.0, y[0]=2192.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1262186, downTime=1261784, deviceId=-1, source=0x1002, displayId=0, eventId=-759600535 }
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=758.84ms min=67.83ms max=1449.85ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+D/BtGatt.ScanManager( 8809): uid 10130 isForeground true scanMode -1
+D/BtGatt.ScanManager( 8809): uid 10130 isForeground true scanMode -1
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124841,69400
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124841,69400
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1265.83ms min=117.00ms max=2414.67ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callbacks, because the new mobile icons are enabled
+I/NearbySharing( 5521): SharingTileService destroyed [CONTEXT service_id=194 ]
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124841,69400
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124841,69400
+D/ActivityManager(  541): freezing 9816 com.google.android.dialer
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1008.98ms min=68.15ms max=1949.82ms count=2
+W/BpBinder(10558): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+W/ProcessState(10558): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+I/hwservicemanager(  155): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+I/Gralloc4(10558): mapper 4.x is not supported
+I/servicemanager(    0): Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124841,69400
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124841,69400
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=999.60ms min=66.69ms max=1932.51ms count=2
+D/AndroidRuntime(10560): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+I/AndroidRuntime(10560): Using default boot image
+I/AndroidRuntime(10560): Leaving lock profiling enabled
+I/app_process(10560): Core platform API reporting enabled, enforcing=false
+I/app_process(10560): Using CollectorTypeCC GC.
+D/nativeloader(10560): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+D/app_process(10560): Time zone APEX ICU file found: /apex/com.android.tzdata/etc/icu/icu_tzdata.dat
+D/app_process(10560): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt72l.dat
+W/app_process(10560): Unexpected CPU variant for x86: x86_64.
+W/app_process(10560): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+W/app_process(10560): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+W/app_process(10560): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+D/AndroidRuntime(10560): Calling main entry com.android.commands.uiautomator.Launcher
+D/UiAutomationConnection(10560): Created on user UserHandle{0}
+I/UiAutomation(10560): Initialized for user 0 on display 0
+W/UiAutomation(10560): Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+D/AccessibilityManagerService(  541): changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+I/UiAutomationManager(  541): Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation) when called by user 0
+W/WindowMagnificationMgr(  541): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+I/AiAiEcho( 1648): Settings changed for uri: content://settings/secure/accessibility_enabled
+V/UiAutomation(10560): Init UiAutomation@eff4329[id=52, displayId=0, flags=0]
+D/BatterySaverPolicy(  541): accessibility changed to true, updating policy.
+I/AiAiEcho( 1648): Predicting[0]: 
+W/WindowMagnificationMgr(  541): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+I/A       ( 1840): NGA disabled since it's running Panthera and at least one a11y feature is on.
+I/A       ( 1840): Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/A       ( 1654): Unsubscribed to apa or classic variant change.
+I/A       ( 1654): APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+I/A       ( 1654): [Memory] eligibility: StashEligibility{4}
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+I/AiAiEcho( 1648): Settings changed for uri: content://settings/secure/accessibility_enabled
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+W/PageIndicator(  899): Total number of pages invalid: 0. Assuming 1 page.
+W/PageIndicator(  899): Total number of pages invalid: 0. Assuming 1 page.
+D/ConnectivityService(  541): handleLingerComplete for [105 CELLULAR]
+I/ConnectivityService(  541): Update capabilities for net 105 : -FOREGROUND
+I/Netd    (  354): Destroyed 1 sockets for netId 105 permission=1 in 351us
+I/netd    (  354): networkSetPermissionForNetwork(105, 1) <4.21ms>
+W/resolv  (  354): SSL_connect write error 0, mark 0xf006b: Try again
+W/resolv  (  354): TLS Handshake failed
+W/resolv  (  354): query failed
+W/resolv  (  354): validateDnsTlsServer returned 0 for 10.42.0.1
+W/resolv  (  354): Validation failed
+I/AccessibilityNodeInfoDumper(10560): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@4aba6; boundsInParent: Rect(0, 0 - 0, 49); boundsInScreen: Rect(99, 313 - 99, 362); boundsInWindow: Rect(99, 313 - 99, 362); packageName: com.google.android.apps.nexuslauncher; className: android.widget.TextView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.google.android.apps.nexuslauncher:id/subtitle_text; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+W/AccessibilityNodeInfoDumper(10560): Fetch time: 4ms
+W/WindowMagnificationMgr(  541): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+D/AccessibilityManagerService(  541): restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+I/AiAiEcho( 1648): Settings changed for uri: content://settings/secure/accessibility_enabled
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+D/AndroidRuntime(10560): Shutting down VM
+I/AiAiEcho( 1648): Predicting[0]: 
+I/AiAiEcho( 1648): EchoTargets: 
+I/AiAiEcho( 1648): Filtered by AiAi flag check: 
+I/AiAiEcho( 1648): Ranked targets strategy: SORT, count: 0, ranking metadata: 
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+I/AiAiEcho( 1648): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+W/PageIndicator(  899): Total number of pages invalid: 0. Assuming 1 page.
+I/A       ( 1840): NGA enabled in interactor.
+I/A       ( 1840): Nga state changed to NgaStateDetails{state=ENABLED, isSpecialExperience=false}
+I/A       ( 1654): Initializing all components
+D/BatterySaverPolicy(  541): accessibility changed to false, updating policy.
+I/A       ( 1654): APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+I/A       ( 1654): [Memory] eligibility: StashEligibility{6}
+I/A       ( 1654): onIsEnabledChanged, isEnabled: false
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+I/A       ( 1654): onOpaVisibilityChanged: false
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+I/A       ( 1654): State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+I/A       ( 1654): Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+I/A       ( 1654): onActiveStateChangeEvent: IDLE => IDLE
+I/A       ( 1654): #onActiveStateChangeEvent, newState: IDLE, previousState: IDLE.
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124841,69476
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124841,69476
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+I/A       ( 1654): Setting session to type: NO_SESSION
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+I/A       ( 1654): setNavBarVisible: GestureNavBarVisible{navbarVisible=true}
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+W/A       ( 1654): Disposing empty manager. Did you forgot to subscribe observables?
+I/A       ( 1654): onDisabled. Registered: false
+I/A       ( 1654): on opa visibility changed false
+I/A       ( 1654): on opa visibility changed false
+I/A       ( 1654): stopListening(NGA_PAUSED_UNKNOWN_REASON, NGA_CREATE), idleOverride=NOT_LISTENING
+I/A       ( 1654): Initialize
+I/NgaEntryPointEventSendr( 1654): setupConnection
+D/BtGatt.ScanManager( 8809): uid 10130 isForeground true scanMode -1
+D/BtGatt.ScanManager( 8809): uid 10130 isForeground true scanMode -1
+I/A       ( 1840): Creating pss binder().
+I/NgaEntryPointEventSendr( 1654): State changed: Disconnected => Connecting
+I/NgaEntryPointEventSendr( 1654): onServiceConnected
+I/A       ( 1840): Calling beginBinderSession().
+I/A       ( 1654): Successfully initialized all components
+I/A       ( 1840): beginBinderSession(): calling binder
+I/NgaEntryPointEventSendr( 1654): State changed: Connecting => Ready
+W/ActivityManager(  541): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+I/PBSessionCacheImpl( 1840): Deleted sessionId[8094202181886730] from persistence.
+I/A       ( 1840): Using proto config with mendel
+I/A       ( 1840): Using proto config with mendel
+W/A       ( 1840): UiCallbackStub-onGenericEvent[ServiceEvent = 241] task was not run. Callback from Service received after client was disposed.
+W/A       ( 1840): UiCallbackStub-onGenericEvent[ServiceEvent = 241] task was not run. Callback from Service received after client was disposed.
+I/NgaEntryPointEventSendr( 1654): State changed: Ready => Disconnected (onOpaDisconnected)
+W/A       ( 1840): UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+I/PBSessionCacheImpl( 1840): Deleted sessionId[8094202181886733] from persistence.
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=825.38ms min=66.92ms max=1583.84ms count=2
+I/logd    (    0): logdr: UID=0 GID=0 PID=10584 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124841,69476
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124841,69476
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1099.76ms min=65.72ms max=2133.79ms count=2
+I/PhenotypeProcessReaper( 5467): Memory state is: 100
+I/PhenotypeProcessReaper( 5521): Memory state is: 100
+D/ActivityManager(  541): freezing 5027 com.google.android.settings.intelligence
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124881,69476
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124881,69476
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1166.57ms min=67.70ms max=2265.44ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+D/WifiNl80211Manager(  541): Scan result ready event
+D/WifiNative(  541): Scan result ready event
+D/StatusBarIconController(  899): ignoring old pipeline callbacks, because the new mobile icons are enabled
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124881,69476
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124881,69476
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1101.24ms min=65.91ms max=2136.56ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124881,69476
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124881,69476
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1107.29ms min=63.08ms max=2151.49ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124881,69516
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124881,69516
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1099.73ms min=65.34ms max=2134.11ms count=2
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124881,69516
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124881,69516
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1116.30ms min=82.12ms max=2150.48ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+W/ProcessStats(  541): Tracking association SourceState{dede897 com.google.android.gms.persistent/10130 BFgs #12864} whose proc state 4 is better than process ProcessState{d7fb636 com.google.android.gms/10130 pkg=com.google.android.gms} proc state 14 (156 skipped)
+D/BtGatt.ScanManager( 8809): uid 10130 isForeground true scanMode -1
+D/BtGatt.ScanManager( 8809): uid 10130 isForeground true scanMode -1
+D/StatusBarIconController(  899): ignoring old pipeline callbacks, because the new mobile icons are enabled
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124921,69516
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124921,69516
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1183.32ms min=85.75ms max=2280.88ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124921,69516
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124921,69516
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1125.31ms min=68.49ms max=2182.12ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124921,69556
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124921,69556
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1224.60ms min=65.80ms max=2383.41ms count=2
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124921,69556
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124921,69556
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1116.91ms min=67.78ms max=2166.04ms count=2
+I/openvpn ( 8538): Line from managment >BYTECOUNT:124961,69556
+D/>>>>    ( 8538): CMD: BYTECOUNTargument: 124961,69556
+D/StatusBarIconController(  899): ignoring old pipeline callbacks, because the new mobile icons are enabled
+W/AiAiEcho( 1648): LyftNotificationParser Ridesharing ETA not enabled
+W/AiAiEcho( 1648): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+D/EGL_emulation(  899): app_time_stats: avg=1149.74ms min=65.86ms max=2233.62ms count=2
+D/StatusBarIconController(  899): ignoring old pipeline callback because the new wifi icon is enabled
+I/logd    (    0): logdr: UID=0 GID=0 PID=10598 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

@@ -1,0 +1,33 @@
+D/AndroidRuntime(10440): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+I/AndroidRuntime(10440): Using default boot image
+I/AndroidRuntime(10440): Leaving lock profiling enabled
+D/AndroidRuntime(10440): Calling main entry com.android.commands.monkey.Monkey
+I/AndroidRuntime(10440): VM exiting with result code 0.
+I/ActivityManager(  541): Start proc 10463:com.psiphon3:vpn/u0a192 for service {com.psiphon3/ca.psiphon.library.PsiphonVpnService}
+I/om.psiphon3:vpn(10463): Using CollectorTypeCC GC.
+W/om.psiphon3:vpn(10463): Unexpected CPU variant for x86: x86_64.
+W/om.psiphon3:vpn(10463): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+E/om.psiphon3:vpn(10463): Not starting debugger since process cannot load the jdwp agent.
+--------- beginning of crash
+F/libc    ( 6216): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 10482 (DefaultDispatch), pid 6216 (com.psiphon3)
+F/libc    (10463): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 10507 (DefaultDispatch), pid 10463 (om.psiphon3:vpn)
+I/crash_dump64(10515): obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+I/tombstoned(  213): received crash request for pid 10507
+I/crash_dump64(10515): performing dump of process 10463 (target tid = 10507)
+I/crash_dump64(10518): obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+I/tombstoned(  213): received crash request for pid 10482
+I/tombstoned(  213): enqueueing crash request for pid 10482
+F/DEBUG   (10515): Cmdline: com.psiphon3:vpn
+F/DEBUG   (10515): pid: 10463, tid: 10507, name: DefaultDispatch  >>> com.psiphon3:vpn <<<
+F/DEBUG   (10515): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+I/crash_dump64(10518): performing dump of process 6216 (target tid = 10482)
+I/DropBoxManagerService(  541): add tag=data_app_native_crash isTagEnabled=true flags=0x2
+I/ActivityManager(  541): Process com.psiphon3:vpn (pid 10463) has died: vis BTOP
+W/ActivityManager(  541): Scheduling restart of crashed service com.psiphon3/ca.psiphon.library.PsiphonVpnService in 1000ms for connection
+F/DEBUG   (10518): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+I/DropBoxManagerService(  541): add tag=data_app_native_crash isTagEnabled=true flags=0x2
+D/AndroidRuntime(10560): >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+I/AndroidRuntime(10560): Using default boot image
+I/AndroidRuntime(10560): Leaving lock profiling enabled
+D/AndroidRuntime(10560): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime(10560): Shutting down VM

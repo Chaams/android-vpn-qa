@@ -1,0 +1,11 @@
+{
+  "label": "25-apres-deconnexion",
+  "captured_at": "2026-12-07T00:16:31Z",
+  "package": "se.leap.riseupvpn",
+  "focus": "mCurrentFocus=Window{d5df7bd u0 se.leap.riseupvpn/se.leap.bitmaskclient.base.MainActivity}",
+  "tunnels": [
+    "tun1"
+  ],
+  "route": "8.8.8.8 dev tun1 table tun1 src 10.42.0.7 uid 0 \n    cache",
+  "crashes": 0
+}

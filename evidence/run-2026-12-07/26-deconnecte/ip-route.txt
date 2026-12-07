@@ -1,0 +1,2 @@
+8.8.8.8 via 10.0.2.2 dev wlan0 table wlan0 src 10.0.2.16 uid 0 
+    cache 

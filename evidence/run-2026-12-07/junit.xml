@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="android-vpn-qa" tests="9" failures="0" errors="0" skipped="0">
+  <testcase classname="vpnqa.checks" name="DEV-01 Device reachable" />
+  <testcase classname="vpnqa.checks" name="APP-01 Application installed" />
+  <testcase classname="vpnqa.checks" name="APP-02 Cold start shows the app" />
+  <testcase classname="vpnqa.checks" name="VPN-01 Tunnel interface exists" />
+  <testcase classname="vpnqa.checks" name="VPN-02 Default route uses the tunnel" />
+  <testcase classname="vpnqa.checks" name="VPN-03 DNS handled by the VPN" />
+  <testcase classname="vpnqa.checks" name="LIF-01 Survives 20s in background" />
+  <testcase classname="vpnqa.checks" name="LIF-02 Rotation does not kill the app" />
+  <testcase classname="vpnqa.checks" name="VPN-04 Force-stop tears the tunnel down" />
+</testsuite>

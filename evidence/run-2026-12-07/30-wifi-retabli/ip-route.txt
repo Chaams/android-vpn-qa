@@ -1,0 +1,2 @@
+8.8.8.8 dev tun0 table tun0 src 10.42.0.19 uid 0 
+    cache 

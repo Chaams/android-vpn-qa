@@ -3,14 +3,21 @@
 > Campagne menée le 7 décembre 2026 sur émulateur, avec collecte de preuves
 > par ADB. Les résultats réels, y compris les échecs, sont dans
 > [`evidence/`](evidence/) et [`docs/rapport-campagne.md`](docs/rapport-campagne.md).
+>
+> **Note d'exécution.** Psiphon 2.5.13 n'embarque que des binaires ARM et
+> crashe en `SIGILL` sur l'émulateur `x86_64` dès la première connexion
+> ([BUG-01](docs/bugs/BUG-01-psiphon-sigill-emulateur-x86_64.md)). Les cas
+> TC-03 à TC-12 ont donc été rejoués sur **Riseup VPN 1.7.1**, application
+> libre équivalente (`x86_64`) ; seuls les cas portant explicitement sur
+> Psiphon (onboarding, notifications) ont été observés sur Psiphon.
 
 ## 1. Objet
 
 Vérifier qu'une application VPN gratuite grand public (Psiphon, APK officiel
-`psiphon.ca`) tient ses promesses minimales de sécurité côté appareil :
-le tunnel s'établit, **tout** le trafic passe par lui, il se démonte
-proprement, et l'application ne casse pas le réseau quand on la met en
-arrière-plan, qu'on tourne l'écran ou qu'on la tue.
+`psiphon.ca`, puis Riseup VPN en repli) tient ses promesses minimales de
+sécurité côté appareil : le tunnel s'établit, **tout** le trafic passe par
+lui, il se démonte proprement, et l'application ne casse pas le réseau quand
+on la met en arrière-plan, qu'on tourne l'écran ou qu'on la tue.
 
 Ce n'est pas un audit de sécurité de Psiphon (pas d'analyse du chiffrement,
 des serveurs, ni de la politique de logs). C'est une campagne de test
@@ -43,7 +50,7 @@ fonctionnelle et réseau, du point de vue de l'utilisateur.
 | Hôte | Windows 11, 16 Go+ RAM (voir `evidence/run-*/environnement.txt`) |
 | Émulateur | AVD `vpnqa-api34`, image `system-images;android-34;google_apis;x86_64` |
 | ADB | platform-tools 37.0.3 |
-| Application | Psiphon, APK officiel téléchargé sur `psiphon.ca` (empreinte SHA-256 dans `evidence/`) |
+| Application | Psiphon 2.5.13 (APK officiel `psiphon.ca`, SHA-256 dans le rapport) ; repli : Riseup VPN 1.7.1 (`riseup.net`) |
 | Réseau | connexion de l'hôte, partagée par l'émulateur (NAT) |
 | Outils | `vpnqa` (ce dépôt), `adb logcat`, `ip`, `dumpsys connectivity` |
 
@@ -70,7 +77,7 @@ Trois couches, dans cet ordre :
 
 ### Oracles
 
-- Un tunnel annoncé par l'UI doit être visible dans `ip -o link show`
+- Un tunnel annoncé par l'UI doit être visible dans `ip addr`
   (`tun*`) **et** la route vers une IP publique doit sortir par cette interface.
 - Après déconnexion ou arrêt forcé, plus aucune interface `tun*` ne doit subsister.
 - Aucun `FATAL EXCEPTION` ni `ANR in` dans logcat pendant le scénario.
@@ -119,7 +126,7 @@ dans ce cadre.
    coupe bien l'interface mais ne teste pas le handover réel.
 3. **Pas d'interception TLS.** Psiphon protège son propre trafic et
    l'application n'expose pas de proxy ; l'analyse se limite à la couche
-   réseau observable (interfaces, routes, DNS). Voir §4 de
+   réseau observable (interfaces, routes, DNS). Voir §8.4 de
    `docs/rapport-campagne.md` pour la tentative d'interception et son résultat.
 4. **Un seul appareil, une seule version d'Android (API 34).** Pas de
    couverture multi-constructeurs.
@@ -142,7 +149,7 @@ versionnées, et un rapport de campagne qui liste aussi ce qui n'a pas pu
 | --- | --- |
 | Plan de test | ce fichier |
 | Cas de test (12) | `docs/cas-de-test.md` |
-| Harnais automatisé | `vpnqa/`, 29 tests unitaires |
+| Harnais automatisé | `vpnqa/`, 36 tests unitaires |
 | Rapport de campagne | `docs/rapport-campagne.md` |
 | Rapports de bug | `docs/bugs/BUG-*.md` |
 | Preuves brutes | `evidence/run-<date>/` |
