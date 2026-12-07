@@ -20,7 +20,7 @@ contraire.
 | Indicateur | Valeur |
 | --- | --- |
 | Checks automatisés | **9 / 9 PASS** (`report.md`, `junit.xml`) |
-| Cas de test exécutés | 12 (2 partiels, 1 échec fonctionnel lié à l'UI) |
+| Cas de test exécutés | 12, dont 1 échec partiel (TC-10) et 1 PASS partiel (TC-11) |
 | Bugs retenus | 3 : 1 × S2, 2 × S3 |
 | Fuite de trafic observée tunnel établi | aucune sur les oracles testés |
 | IP publique de sortie | directe `102.104.230.54` → tunnel `51.159.197.229` |
